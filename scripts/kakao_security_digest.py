@@ -29,7 +29,7 @@ def fetch(url: str, data: bytes | None = None, headers: dict[str, str] | None = 
 
 
 def clean(text: str) -> str:
-    return re.sub(r"\\s+", " ", re.sub(r"<[^>]+>", " ", text or "")).strip()
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", text or "")).strip()
 
 
 def parse_date(value: str | None) -> datetime | None:
