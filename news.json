@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T12:55:17.128Z",
+  "updatedAt": "2026-12-02T15:07:57.267Z",
   "sources": [
     {
       "source": "boannews",
@@ -13,6 +13,14 @@
     }
   ],
   "items": [
+    {
+      "source": "boannews",
+      "sourceLabel": "보안뉴스",
+      "title": "개인정보위 분쟁조정위원장에 최경진 교수 위촉",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147724",
+      "published": "2026-12-02 22:40:00",
+      "description": "개인정보보호위원회(개인정보위) 분쟁조정위원장에 최경진 가천대 법과대학 교수가 위촉됐다. 개인정보위는 2일 개인정보분쟁조정위원회 신임 위원장에 최 교수를 위촉했다고 밝혔다. 개인정보분쟁조정위원회 신규 위원에는 △김상분 법무법인 한중 변호사 △박미영 원광대 법학전문대학원 교수 △이동진 서울대 법학전문대학원 교수 △이수진 법무법인 평안 변호사 △최주선 법무법인 원 변호사 △황다연 소비자와함께 공동대표 등 6인이 위촉됐다. 이번 신규"
+    },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
@@ -84,14 +92,6 @@
       "link": "https://www.boannews.com/news/articleView.html?idxno=147704",
       "published": "2026-12-02 12:50:00",
       "description": "보안·거버넌스 체계(31%)와 체계적으로 정비된 데이터(25%)가 AI 성과를 가르는 핵심 요소 1·2위로 꼽혔다. 파수 AI 연구 조직 ‘FDI 리서치’가 지난 10월 국내 주요 기업·기관 AI·IT·보안 담당자 134명을 설문한 결과다. AI 인력 역량·숙련도는 16%로 뒤를 이었고, 우수한 AI 모델(10%)과 충분한 인프라·예산(8%)을 꼽은 응답은 상대적으로 적었다.AI 결과가 기대에 못 미치는 이유로도 데이터 문제가"
-    },
-    {
-      "source": "boannews",
-      "sourceLabel": "보안뉴스",
-      "title": "FIDO 얼라이언스, ‘패스키 데이 인 서울’(Passkey Day in Seoul)’ 성료",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147701",
-      "published": "2026-12-02 12:50:00",
-      "description": "글로벌 온라인 인증 기술 표준화 단체 FIDO 얼라이언스(FIDO Alliance)가 12월 1일 서울 강남구 한국과학기술회관에서 ‘2026 FIDO 얼라이언스 서울 세미나 - 패스키 데이 인 서울’(Passkey Day in Seoul)을 개최했다.이날 행사는 오전 기술 워크숍과 오후 메인 세미나로 진행됐다. 오전 워크숍에서는 △FIDO2 기반 패스키 구현 △기업용 패스워드리스 인증 △AI 에이전트를 위한 양자내성암호(PQC"
     },
     {
       "source": "kisa",
