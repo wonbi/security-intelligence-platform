@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:27:15.664Z",
+  "updatedAt": "2026-12-08T04:24:06.719Z",
   "sources": [
     {
       "source": "boannews",
@@ -16,82 +16,98 @@
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "서울행정법원, 이상중 前 KISA 원장 해임처분 집행정지 인용",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147827",
-      "published": "2026-12-07 17:59:01",
-      "description": "법원이 이상중 전 한국인터넷진흥원(KISA) 원장의 해임 처분 효력을 임시 정지했다. 해임 40일 만에 원장 지위를 회복하면서 내년 1월 만료되는 잔여 임기를 소화할 가능성이 커졌다.서울행정법원 행정13부는 7일 이상중 원장이 낸 해임처분 집행정지 신청을 인용했다. 이에 따라 지난 10월 28일 내려진 해임 효력은 본안소송 판결 선고일로부터 30일이 되는 날까지 멈춘다. 재판부는 해임이 집행되면 회복하기 어려운 손해가 우려되고"
+      "title": "배달 주소까지 담겼다... 도어대시 해킹 유출 데이터에 이메일 2억7400만 개",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147834",
+      "published": "2026-12-08 11:40:00",
+      "description": "미국 음식 배달 플랫폼 도어대시 해킹으로 빼낸 것으로 알려진 데이터에 이메일 주소 2억7400만 개가 담긴 것으로 나타났다. 이름과 전화번호, 배달 주소도 함께 들어 있다.유출 확인 서비스 해브아이빈폰드(Have I Been Pwned)는 7일(현지시각) 도어대시 유출 데이터를 등록했다. 테크크런치에 따르면 이 서비스는 보안 연구자 트로이 헌트(Troy Hunt)가 운영한다. 등록된 계정은 2억7390만 개다. 해브아이빈폰드는"
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "개인정보보호법회 회장에 김도승 전북대 교수",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147826",
-      "published": "2026-12-07 17:47:58",
-      "description": "김도승 전북대 법합적문대학원 교수가 개인정보보학회장을 연임한다. 개인정보보호법학회는 4일 서울 크레센도빌딩에서 개최된 2026년 정기총회에서 김도승 현 학회장을 제9대 회장으로 선출했다고 7일 밝혔다. 이에 따라 김 교수는 8-9대 개인정보보호법학회 회장을 연임하게 됐다. 임기는 2027년 2월 15일부터 2년 간이다.김 교수는 개인정보보호위원회 규제심사위원회 민간위원장, 개인정보분쟁조정위원회 위원, 국가인공지능전략위원회 공공"
+      "title": "인하대 항공드론사업단 학생팀, 드론 자율비행 경진대회서 ‘교육부장관상’ 영예",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147847",
+      "published": "2026-12-08 11:23:49",
+      "description": "인하대학교(총장 최기영)는 항공드론사업단 소속 학생들이 최근 열린 ‘2026 Dynamic Drone 3종 챌린지 경진대회’에서 최고상인 교육부장관상(대상)을 받았다고 8일 밝혔다.교육부와 한국연구재단이 주최하고 항공·드론 혁신융합대학사업단 컨소시엄(인하대·한국항공대·한서대·경북대·연암공과대)이 주관한 이번 대회는 ‘2026 CO-SHOW’ 행사와 연계해 진행됐다. 첨단 항공·드론 분야의 실무형 인재를 양성하고 학생들의 자기 "
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "‘화이트해커 총동문회’ 공식 출범... ‘화이트햇 송년의 밤’ 개최",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147824",
-      "published": "2026-12-07 17:22:25",
-      "description": "차세대 보안을 책임질 화이트해커들이 모여 한 해를 돌아보는 행사를 가졌다. 인공지능(AI)을 악용한 침해 사고가 잇달아 발생하는 가운데, 해킹 징후를 사전 포착하고 조치할 수 있도록 지원하는 화이트해커들은 지속적으로 한국 보안의 미래를 지켜 나간다는 각오다. 한국인터넷진흥원(KISA)은 7일 서울 송파구 시그니엘 그랜드볼룸에서 ‘2026 화이트햇 송년의 밤’을 개최했다. 행사에선 ‘화이트해커 총동문회’의 공식 출범을 알리는 출"
+      "title": "선사·항만·조선소 랜섬웨어 224% 급증... 선박 제어망 침투 경고",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147849",
+      "published": "2026-12-08 11:22:53",
+      "description": "해양 사이버보안 기업 싸이터(CYTUR, 대표 조용현)는 선사·항만·조선소 랜섬웨어가 224% 급증했다는 분석을 담은 ‘2027 해양 사이버 위협 백서’를 8일 발간했다.싸이터는 업무망으로 침투한 랜섬웨어가 운영기술(OT) 제어시스템까지 멈춰 세운다고 진단했다. 실제로 이달 국내 대형 배터리 제조사도 랜섬웨어 추정 공격 감지 2시간30분 만에 망을 끊고 국내외 11개 생산법인 가동을 중단했다. 항해 중인 선박은 즉시 정지와 인"
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "LF몰, 외부 비인가 접근으로 개인정보 유출",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147825",
-      "published": "2026-12-07 17:03:12",
-      "description": "온라인 쇼핑몰 LF몰에서 해킹으로 인한 회원 개인정보 유출 사고가 발생했다. LF몰은 4일 외부 비인가자가 개인정보 처리 시스템에 접근한 것을 확인했다고 7일 공지했다. 이에 따라 아이디와 암호화된 비밀번호, 이름, 생년월일, 휴대폰 번호, 성별, 이메일 주소 등 고객 개인정보가 유출됐다. 고객 약 15만3000명의 정보가 유출된 것으로 알려졌다. 사고는 4일 오후 2시경 발생했다. LF몰은 사고 인지 후 즉시 비인가 접근 경"
+      "title": "행안부, 2027년 재난안전 투자 확대 및 전산 보안 강화 예산 294억원 증액",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147848",
+      "published": "2026-12-08 11:17:43",
+      "description": "행정안전부(장관 윤호중, 이하 행안부)가 2027년 재난안전관리체계 강화를 위한 투자를 확대한다. 지능형 CCTV와 안전펜스 등 안전시설 확충을 지원하는 신규 사업을 추진하고 AI 기반 전산망 공격과 개인정보 유출 사고에 대응하기 위한 전산 보안 강화 예산도 증액했다.2027년도 행안부 예산은 2일 국회 본회의 의결을 거쳐 86조 2971억원으로 확정됐다. 올해 본예산 대비 9조 3916억원(12.2%), 내년도 정부안 대비 "
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "파이오링크-망고부스트, ’AI 팩토리 보안’ 협력 나서",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147823",
-      "published": "2026-12-07 16:41:22",
-      "description": "파이오링크(대표 조영철)와 망고부스트(대표 김장우)가 AI 인프라 보안 강화 및 공동 사업 확대에 나선다.양사는 고성능 AI 인프라와 네트워크·보안 기술 결합을 위한 업무협약(MOU)를 체결했다고 7일 밝혔다.최근 기업과 공공기관의 AI 도입이 확대되면서 고성능 인프라뿐만 아니라 이를 안전하고 안정적으로 운영하기 위한 네트워크·보안 기술의 중요성도 커지고 있다. 특히 데이터 보안과 데이터 주권, AI 운영 효율성 확보를 위해 "
+      "title": "국토부, 2028년 도심항공교통 상용화 목표로 실제 서비스 노선 실증 추진",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147837",
+      "published": "2026-12-08 11:08:31",
+      "description": "국토교통부(장관 홍지선)가 2028년 도심항공교통(UAM) 초기 서비스 개시를 목표로 운영체계를 마련하고 지방정부와 기업이 참여하는 실증 및 상용화 지원사업을 본격 추진한다.국토부는 8일 서울 강서구 코엑스마곡에서 제10차 UAM 팀 코리아(UTK) 본협의체를 개최하고 ‘UAM 초기 시범운용모델 운영기준’과 ‘Neo K-UAM 그랜드챌린지’(Neo GC) 추진계획 등을 심의했다.시범운용모델에는 공공서비스와 지역연계, 공항연계,"
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "9만명 유출 ‘굿닥’ 데이터, 다크웹 매물로?... 샘플 일부 실제로 확인 돼",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147822",
-      "published": "2026-12-07 16:17:03",
-      "description": "최근 병원 예약 플랫폼 굿닥 이용자 9만여명의 개인정보가 유출된 가운데, 사고 6일 만에 다크웹 포럼에서 굿닥 데이터라고 주장하는 판매글이 게시됐다. 샘플 일부가 실제 데이터인 것으로 분석돼, 대량의 의료 데이터가 불법 유통되고 있을 가능성을 시사한다.7일 다크웹 포럼에는 ‘굿닥 데이터 580만 행’이라고 주장하는 판매 글이 게시돼 있다. 다만 이 데이터가 최근 있었던 굿닥 이용자 개인정보 유출 건과 관련된 것인지는 아직 확인"
+      "title": "FIDO 얼라이언스, 피싱 취약 ‘SMS OTP’ 대체할 차세대 전화번호 인증 표준화 착수",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147844",
+      "published": "2026-12-08 11:04:02",
+      "description": "글로벌 인증 표준 기관 FIDO 얼라이언스(FIDO Alliance)가 보안성과 사용자 프라이버시를 강화한 ‘전화번호 보유 검증’(PNPV: Phone Number Possession Verification) 솔루션 표준화 이니셔티브를 공식 출범한다고 밝혔다.구글이 안드로이드에 선도 도입한 암호화 전화번호 검증 기술과 애플의 기초 설계 작업을 토대로 추진되는 이번 프로젝트는, 해킹과 피싱에 취약한 기존 SMS 일회용 비밀번호("
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "KISIA, 전국 5개 권역 560개사에 보안 교육... 16개 보안기업 참여",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147821",
-      "published": "2026-12-07 14:59:32",
-      "description": "한국정보보호산업협회(KISIA, 회장 김진수)는 국내 보안 기업 16개사와 협력해 전국 5개 권역(대구·서울·광주·부산·대전)을 순회하며 기업 정보보호최고책임자(CISO)를 대상으로 및 보안 교육을 제공했다. 560개 기업과 700명이 참여하고 기업상담회 686건의 성과를 냈다.KISIA는 5-9월 진행한 ‘2026년 지역 전략기업 및 대상 순회 보안교육’을 성황리에 마무리했다고 7일 밝혔다.과학기술정보통신부와 한국인터넷진흥원"
+      "title": "더스텔스랩, ‘2026 AI 기반 전자기기 부정행위 탐지 기술 세미나’ 개최",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147838",
+      "published": "2026-12-08 11:03:11",
+      "description": "더스텔스랩과 글로벌티에쓰시엠그룹이 17일 서울 여의도 FKI타워(전경련회관) 타워동 3층 파인 1관에서 ‘2026 AI 기반 전자기기 부정행위 탐지 기술 세미나’를 개최한다.이 세미나는 각 시험 시행기관이 부정행위 예방 대책을 수립·운영하는 과정에서 겪는 혼선을 해소하고, 공통으로 활용할 수 있는 표준 대응 매뉴얼을 제시하기 위해 마련됐다. 행사는 오전 10시와 오후 2시, 오후 4시 등 총 3회(회당 60분, 회당 정원 40"
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "“중소중견기업 4개 중 1개 ‘보안 미흡’으로 계약상실”",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147820",
-      "published": "2026-12-07 14:37:44",
-      "description": "중소중견기업 4개 중 하나가 IT 보안 요구사항을 충족하지 못해 고객사와 계약을 상실하는 불이익을 겪은 것으로 나타났다.7일 카스퍼스키(한국지사장 이효은)는 세계 중소중견기업의 ‘계약관련 보안요구사항 충족 현황 조사’ 결과를 발표했다.조사는 직원 수 50~499명 규모 기업의 IT 보안 전문가 및 사이버 보안 의사결정권자 2516명을 대상으로 이뤄졌다. 브라질, 멕시코, 콜롬비아, 아르헨티나, 칠레, 페루, 프랑스, 독일, 이"
+      "title": "한화비전 “전 세계 물리보안 리더 10명 중 8명, AI 영상보안 투자 확대”... 글로벌 보고서 공개",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147845",
+      "published": "2026-12-08 11:01:58",
+      "description": "세계 각국 기업들이 AI 기반 영상보안 시스템의 중요성에 주목하며 관련 투자를 확대할 계획인 것으로 나타났다. AI 등 첨단기술 발전으로 다양한 영상 데이터를 활용할 수 있게 되면서, 영상보안 역량이 단순 자산 보호를 넘어 기업 운영과 의사결정을 돕는 도구로 진화하고 있다는 분석이다.한화비전은 8일 이 같은 내용을 담은 글로벌 조사 보고서 ‘The Readiness Gap: AI 도입을 넘어 운영 성과로’를 공개했다. 이번 보"
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "엔텍디바이스코리아, 제63회 무역의 날 ‘300만불 수출의 탑’ 수상",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147819",
-      "published": "2026-12-07 14:28:06",
-      "description": "반도체 솔루션 전문기업 엔텍디바이스코리아(대표 김현철)가 제63회 무역의 날을 맞아 ‘300만불 수출의 탑’을 수상했다고 밝혔다.수출의 탑은 정부와 한국무역협회가 해외시장 개척과 수출 증대에 기여한 기업에 매년 수여하는 포상이다. 엔텍디바이스코리아는 물리보안과 차량용 카메라 분야에서 축적한 반도체 공급 및 기술지원 역량을 기반으로 해외시장을 확대해 왔다.2009년 사업을 시작한 엔텍디바이스코리아는 이미지센서(CMOS Image"
+      "title": "“AI·자율주행 로봇 시대, 보안 간과 안돼”... AI스페라, 한국범죄학회 학술대회서 토론",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147835",
+      "published": "2026-12-08 11:00:40",
+      "description": "사이버 위협 인텔리전스 전문기업 AI스페라(AI SPERA, 대표 강병탁)는 한국범죄학회 학술대회에서 AI와 자율주행 로봇 시대의 사이버보안 해법을 제시했다고 8일 밝혔다. AI스페라 강병탁 대표는 지난 4일 서울대학교 행정대학원에서 개최된 ‘2026년 한국범죄학회 정기학술대회’에 토론자로 참여했다.이번 학술대회에서는 학계와 공공기관, 산업계 전문가들이 참여해 범죄 예방과 사회 안전, 인공지능(AI) 기술의 활용 및 발전 방향"
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "인증 없이 비밀 정보 관리까지... CISA, 애저 API 관리 결함 악용 경고",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147806",
-      "published": "2026-12-07 14:25:00",
-      "description": "미국 사이버보안·인프라보안청(CISA)이 마이크로소프트 클라우드 애저의 API 관리(Azure API Management) 서비스 결함 등 3건을 알려진 악용 취약점(KEV) 목록에 4일(현지시각) 추가했다. 연방기관은 7일까지 조치를 마쳐야 한다.더해커뉴스에 따르면 애저 API 관리 결함(CVE-2026-139934)은 권한 확인이 잘못된 문제다. 인증을 거치지 않은 원격 공격자가 조작한 요청을 클래식 등급 서비스에 보내면 "
+      "title": "AI 암호 연구에 보안 인가 요구 검토... 미국 NSA, 연구 제한 방안 저울질",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147836",
+      "published": "2026-12-08 11:00:02",
+      "description": "미국 국가안보국(NSA)이 인공지능(AI)을 이용한 암호 연구를 폭넓게 제한하는 방안을 검토하고 있다. AI 기업들은 NSA 요청으로 관련 연구를 이미 멈춘 것으로 알려졌다.로이터는 6일(현지시각) 논의 내용을 아는 두 사람을 인용해 NSA가 일부 민감한 작업에 정부 보안 인가를 요구하는 방안을 검토하고 있다고 보도했다. 상업용 AI 이용자가 암호 알고리즘의 결함을 찾는 방식을 제한하는 방안, AI로 이룬 주요 암호 해독 성과"
+    },
+    {
+      "source": "kisa",
+      "sourceLabel": "KISA 보호나라",
+      "title": "Atlassian 제품 보안 업데이트 권고",
+      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73305",
+      "published": "2026-12-08",
+      "description": ""
+    },
+    {
+      "source": "kisa",
+      "sourceLabel": "KISA 보호나라",
+      "title": "Microsoft 제품 보안 업데이트 권고",
+      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73304",
+      "published": "2026-12-08",
+      "description": ""
     },
     {
       "source": "kisa",
@@ -155,22 +171,6 @@
       "title": "HPE 제품 보안 업데이트 권고",
       "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72339",
       "published": "2026-12-02",
-      "description": ""
-    },
-    {
-      "source": "kisa",
-      "sourceLabel": "KISA 보호나라",
-      "title": "Linux 제품 보안 업데이트 권고",
-      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72338",
-      "published": "2026-12-02",
-      "description": ""
-    },
-    {
-      "source": "kisa",
-      "sourceLabel": "KISA 보호나라",
-      "title": "Jenkins 제품 보안 업데이트 권고",
-      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72337",
-      "published": "2026-12-01",
       "description": ""
     }
   ],
