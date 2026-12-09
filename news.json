@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:27:46.575Z",
+  "updatedAt": "2026-12-09T05:46:44.004Z",
   "sources": [
     {
       "source": "boannews",
@@ -16,82 +16,98 @@
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "공장 멈춘 LG엔솔... “멀티클라우드 등 ‘집중화’ 위험 재고해야\"",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147858",
-      "published": "2026-12-08 19:45:00",
-      "description": "LG에너지솔루션이 사이버 침해로 글로벌 생산공정 가동을 일시 중단한 사태에 대해 보안 전문가들은 “IT 인프라 집중화에 대한 위험을 재고해야 한다”고 공통적으로 지적한다. 국가 경쟁력과 직결되는 주요 기업들은 멀티 클라우드 도입 등 해킹에도 중단 없는 체계 마련에 나서야 한다는 목소리가 나온다.이번 LG엔솔 사고는 한 기업에 대한 해킹 위협이 전 세계 제조 공정 동시 정지와 연계 기업들의 대규모 생산 차질로 직결될 수 있음을 "
+      "title": "경찰청-KISA, 병원 노린 랜섬웨어 ‘나이트스파이어’ 주의보",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147884",
+      "published": "2026-12-09 13:36:48",
+      "description": "경찰청, 한국인터넷진흥원(KISA), 한국사회보장정보원이 최근 국내 중소형 병·의원을 표적으로 삼은 신종 랜섬웨어 ‘나이트스파이어’(NightSpire) 확산에 대응해 위협 정보를 공개하고 보안 수칙 준수를 당부했다.조사 결과, 공격자들은 의료기관의 시스템 구축 및 IT 유지보수 업체를 먼저 해킹해 내부망에 침투한 뒤 원격제어프로그램을 심어 고객사인 병·의원으로 악성코드를 유포하는 수법을 썼다.파일 암호화뿐만 아니라 내부 데이"
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "증권사 이어 한국예탁결제원도... 배당금·상속 조회 창구 타깃",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147860",
-      "published": "2026-12-08 18:49:37",
-      "description": "최근 증권가를 겨냥한 사이버 공격이 잇따르는 가운데, 자본시장 핵심 인프라 기관인 한국예탁결제원까지 침해 사고를 겪은 것으로 확인됐다.한국예탁결제원은 8일 오전 자사 증권대행 홈페이지에서 외부 세력에 의한 해킹 정황을 발견하고 긴급 차단 조치를 단행했다고 밝혔다.이번에 공격 받은 웹사이트는 예탁원을 명의개서대리인으로 지정한 발행 기업과 일반 주주들이 현금 배당 내역이나 상속인 금융거래 등을 조회할 때 이용하는 전용 창구다.예탁"
+      "title": "발전소 가동엔 영향 없다지만... 미국 전력 기업 NRG에너지 고객 정보 빠져나가",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147843",
+      "published": "2026-12-09 12:55:04",
+      "description": "미국 전력 기업 NRG에너지(NRG Energy)에서 고객 정보가 외부로 빠져나갔다. 회사는 발전소 가동과 고객 서비스에는 영향이 없다고 밝혔다.NRG는 최근 미국 증권거래위원회(SEC)에 낸 공시에서 권한 없는 제3자가 일부 고객 정보를 포함한 회사 데이터를 손에 넣은 사실을 최근 알게 됐다고 밝혔다.회사는 사고를 파악한 뒤 사이버 대응 절차를 가동하고 외부 보안 전문가를 불러 조사에 나섰으며 시스템 보안을 강화했다. 지금까"
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "현대카드, 가맹점주 80만명 개인정보 유출... AI 악용 가능성",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147861",
-      "published": "2026-12-08 18:47:24",
-      "description": "현대카드에서 가맹점주 80만명의 개인정보가 유출되는 사고가 발생했다. 금융권 전반에서 해킹 사고가 계속되는 가운데 은행, 보험, 증권업계를 넘어 카드사까지 피해가 번지는 모양새다. 8일 금융권에 따르면, 현대카드는 해킹 공격으로 인해 가맹점주 개인정보가 유출된 사실을 확인하고 금융감독원와 개인정보보호위원회 등 관계 기관에 신고했다. 유출 항목은 가맹점명, 가맹점 주소, 가맹점 전화번호, 포인트 적립률 외 가맹점주 성명, 휴대전"
+      "title": "카스퍼스키, ‘2026-2027 Global Security TOP 100’ 사이버 보안 리더 선정",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147880",
+      "published": "2026-12-09 11:14:10",
+      "description": "글로벌 사이버 보안 리더 카스퍼스키(한국지사장 이효은)는 우수한 성과를 인정받아, 보안뉴스와 시큐리티월드가 선정하는 ‘2026-2027 Global Security TOP 100’의 사이버 보안 대표 기업에 올랐다고 9일 밝혔다.‘Global Security TOP 100’은 국내 보안 전문 미디어인 보안뉴스와 시큐리티월드가 매년 물리 보안 및 사이버 보안 분야에서 우수한 성과를 창출한 국내외 기업 100곳을 선정해 인증하는 "
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "“계정 여러 개 동시에” 미끼... 유튜브 영상 1000여 개로 로블록스 이용자 정보 탈취",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147810",
-      "published": "2026-12-08 17:26:17",
-      "description": "로블록스 이용자를 노리고 유튜브 영상으로 정보 탈취용 크롬 확장 프로그램을 퍼뜨린 캠페인이 드러났다. 보안 기업 체크포인트는 이런 영상 1075개를 찾아냈다고 최근 공개한 보고서에서 밝혔다.영상들은 로블록스를 여러 계정으로 동시에 실행하게 해 주는 확장 프로그램이라며 이용자를 꾀었다. 그래픽 효과(셰이더)를 더해 주거나 게임과 의상을 복제해 준다는 미끼도 있었다. 영상을 올린 채널은 334개, 조회수는 11월23일 기준 357"
+      "title": "국민대 연구팀, 20년간 못 찾았던 국제 오픈소스 VPN 취약점 찾았다",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147881",
+      "published": "2026-12-09 11:13:42",
+      "description": "국민대학교 연구팀이 국제적으로 사용되는 오픈소스 가상사설망(VPN) 소프트웨어에서 20여년간 발견되지 않았던 취약점을 찾아냈다. 국민대학교 정보보안연구소(소장 이옥연) 위한샘 전임연구교수는 9일 오픈소스 VPN 솔루션 ‘스트롱스완’(strongSwan)에서 약 20년간 존재해 온 서비스 거부(DoS) 취약점(CVE-2026-132818)을 독립적으로 발견·보고했다고 밝혔다. 이와 관련 스트롱스완 프로젝트는 7일(현지시간) 보안"
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "패스워드 매니저 고객정보 유출로 '서버' 리스크 부각... 한국 주도 국제표준 X.qspm 주목",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147857",
-      "published": "2026-12-08 16:13:24",
-      "description": "글로벌 패스워드 매니저인 원패스워드(1Password)의 고객정보 유출 사고를 계기로, 사용자 정보를 보관하는 중앙 서버 자체가 공격 대상이 된다는 점이 다시 확인되면서 한국이 주도하는 '서버리스 패스워드 매니저' 국제표준에 관심이 모이고 있다.원패스워드 사고, 비밀번호가 아닌 ‘서버의 회원 정보’가 털렸다원패스워드는 11월 19일 직원의 회사 GitHub 계정이 탈취된 정황을 조사하기 시작했으며 공격자가 이 계정으로 소스코드"
+      "title": "민간 부문 양자내성암호 체계 전환 가이드라인 나왔다",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147882",
+      "published": "2026-12-09 11:10:03",
+      "description": "기업 등 민간 분야 양자 보안 체계 전환을 위한 가이드라인이 나왔다.과학기술정보통신부와 한국인터넷진흥원(KISA)은 9일 서울 잠실 시그니엘에서 개최한 ‘2026년도 양자내성암호 전환 성과공유회’에서 ‘민간 양자내성암호 전환 가이드’ 초안을 배포했다. 민간 기업이 암호자산 식별과 분석, 전환 우선순위 선정, 실행계획 수립, 양자 암호 적용 및 검증 등 PQC 전환 전 과정을 체계적으로 추진할 수 있도록 단계별 수행 절차와 고려"
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "NHN클라우드 데이터센터 해킹에 NHN페이코도 570만명 대규모 유출사고",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147856",
-      "published": "2026-12-08 16:06:00",
-      "description": "간편결제 서비스 ‘페이코’를 운영하는 NHN페이코에서 해킹 공격으로 인해 570만건 이상의 개인정보가 유출되는 대규모 사고가 발생했다. NHN페이코는 5일 외부인의 비인가 접근을 통한 악성코드 설치로 개인정보 유출 사실을 확인했다고 8일 밝혔다. 사고 경위를 보면, 11월 29일 오전 5시25분 NHN페이코가 이용하는 전산 인프라 서비스에 외부 해커가 공격을 시도했다. 이후 보안 취약점을 악용해 관리자 권한을 탈취, 서버 관리"
+      "title": "고객 기록 1400만 건 담긴 DB 뚫렸다... 호주 울워스, 멤버십 앱·웹 접속 막아",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147811",
+      "published": "2026-12-09 10:38:38",
+      "description": "호주 울워스그룹(Woolworths Group)은 4일(현지시각) 사이버 범죄자가 고객 데이터베이스에 무단으로 접근했다고 밝혔다. 이 데이터베이스엔 호주 회원·고객 기록 약 1400만 건이 담겨 있다. 실제 피해를 본 회원·고객 수는 아직 파악 중이다.범죄자가 접근한 정보는 이름과 생년월일, 주소, 이메일 주소, 전화번호, 멤버십 프로그램 에브리데이리워즈(Everyday Rewards) 카드 번호다. 회사는 신용카드·은행 정보"
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "해커 8000만달러 요구... 네슬레, 사이버 보안 사고 징후 조사 착수",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147839",
-      "published": "2026-12-08 14:55:00",
-      "description": "세계 최대 포장 식품 기업 네슬레가 사이버 보안 사고 징후를 조사하고 있다. 한 해킹 조직은 네슬레에서 데이터를 빼냈다며 8000만달러를 요구했지만, 이 주장은 아직 확인되지 않았다.로이터에 따르면 네슬레는 7일(현지시각) 사이버 보안 사고의 징후를 조사하고 있으며 외부 전문가를 불러 사고의 성격과 범위를 파악하고 있다고 밝혔다. 회사는 운영에 영향이 없고 평소대로 돌아가고 있다고 설명했다. 네슬레는 “조사가 진행 중”이라며 "
+      "title": "[배종찬의 보안 빅데이터] LG에너지솔루션 ‘해킹 셧다운’의 뼈아픈 경고",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147877",
+      "published": "2026-12-09 10:29:59",
+      "description": "산업 현장에 전례 없는 사이버 공포가 현실로 닥쳤다. 국내 배터리 업계 1위인 LG에너지솔루션이 외부 사이버 공격을 받아 국내외 모든 생산시설의 가동을 전면 중단하는 초유의 사태가 발생한 것이다. 소셜 빅데이터 분석 플랫폼 썸트렌드(SomeTrend)가 사건 발생 직후인 2026년 12월 6일부터 7일까지 수집한 ‘LG엔솔’ 연관어 데이터를 살펴보면 이번 사태의 파장과 대중의 인식이 선명하게 드러난다. 연관어 지도의 중심에는 "
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "휴네시온 “생산·공급망 차질 빚는 사이버 위협,  OT 보안 재정비 필요”",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147855",
-      "published": "2026-12-08 14:45:00",
-      "description": "최근 국내외 주요 제조기업들이 사이버 공격으로 생산시설 가동에 차질을 빚으면서 운영기술(OT, Operational Technology) 보안의 중요성이 부각되고 있다. 사이버 공격의 피해가 개인정보와 기업 기밀 유출을 넘어 생산 중단과 납품 지연, 공급망 차질로 확대되면서 사이버보안이 기업의 사업 연속성과 산업 경쟁력을 좌우하는 핵심 요소로 자리 잡고 있다.국내 제조기업이 사이버 공격에 따른 피해 확산을 방지하기 위해 글로벌"
+      "title": "오내피플, 가족친화인증 재인증 획득 및 2029년까지 자격 유지",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147878",
+      "published": "2026-12-09 10:25:52",
+      "description": "개인정보보호 컴플라이언스 테크 기업 오내피플(대표 조아영)이 성평등가족부가 주관하는 가족친화인증 재인증 심사를 통과했다고 밝혔다. 2023년 최초 인증을 획득한 오내피플은 이번 재인증을 통해 2029년 11월 30일까지 가족친화기업 자격을 유지한다.가족친화인증은 ‘가족친화 사회환경의 조성 촉진에 관한 법률’에 따라 가족친화경영 체계를 구축하고 관련 제도를 모범적으로 운영하는 기업과 기관에 부여하는 제도다. 재인증은 근로기준 및"
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "그룹아이비, 2027 보안 전망 발표… AI 공격 확산·예측 방어 강조",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147853",
-      "published": "2026-12-08 14:31:00",
-      "description": "그룹아이비(Group-IB, 지사장 김기태)가 ‘2027년 사이버보안 전망’을 8일 발표했다. 보고서에 따르면 AI가 취약점 탐색과 침투 전 과정을 자동화하면서 내년 보안의 승부처는 빠른 사후 대응이 아닌 공격 준비 단계를 포착하는 예측 기반 보안으로 이동한다.그룹아이비는 11개국 이상 디지털 범죄 대응 센터(DCRC)의 위협 인텔리전스와 실제 수사 사례를 토대로 6대 위협과 5대 방어 전략을 도출했다. 특히 무료 오픈소스 A"
+      "title": "비알인포텍-위트콘, AI 공공안전 기술제휴 “지역 맞춤형 자율관제로 국내외 시장 공략”",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147862",
+      "published": "2026-12-09 10:25:09",
+      "description": "물리보안 분야 공공사업 선도기업 비알인포텍(대표 오상록)과 AI 공공안전 전문기업 위트콘(대표 이황기)이 1일 차세대 지능형 물리보안 및 AI 관제 솔루션 고도화와 국내외 시장 공동 진출을 위한 전략적 기술제휴 협약(MOU)을 체결했다.이번 협약은 비알인포텍의 공공 물리보안 인프라 구축 역량·조달 경쟁력에 위트콘의 국산 NPU 및 비전언어모델(VLM) 기반 AI 영상분석·고속검색 기술을 결합해 ‘보는 관제’에서 ‘찾아주고 대응"
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "안랩 “내년 사이버 위협 전망 키워드 ‘에이전트’(AGENT)”",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147854",
-      "published": "2026-12-08 14:05:00",
-      "description": "인공지능(AI) 보안 플랫폼 전문 기업 안랩(대표 강석균)이 내년 보안 전망 키워드로 ‘에이전트’(AGENT)를 제시했다. 올해 AI를 활용한 해킹 공격이 계속되고 있는 가운데 이같은 공격 양상이 더욱 고도화될 것이라는 전망이다. 안랩은 8일 안랩 본사에서 기자 스터디 ‘보안 한 끼’ 행사를 개최하며, 올해 사이버 위협 동향 및 내년 전망에 대해 소개했다. 이날 ‘보안 한 끼’ 행사에서는 양하영 안랩시큐리티인텔리전스센터(ASE"
+      "title": "조달청, 2027년 혁신제품 시범구매에 1130억원 투입",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147865",
+      "published": "2026-12-09 10:24:13",
+      "description": "조달청(청장 백승보)이 인공지능(AI)과 로봇, 드론 등 첨단기술 제품의 공공시장 진입을 지원하기 위해 혁신제품 시범구매 및 실증사업을 확대한다.조달청은 2일 국회 본회의 의결을 거쳐 2027년도 예산이 올해보다 26.1% 증가한 3749억원으로 확정됐다고 밝혔다. 내년에는 혁신조달 강화와 공공조달 AI 전환, 공정한 조달시장 조성에 재정을 집중 투입한다.혁신제품 시범구매 예산은 올해보다 306억원 증가한 1130억원으로 확대"
+    },
+    {
+      "source": "kisa",
+      "sourceLabel": "KISA 보호나라",
+      "title": "Microsoft 제품 보안 업데이트 권고",
+      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73307",
+      "published": "2026-12-09",
+      "description": ""
+    },
+    {
+      "source": "kisa",
+      "sourceLabel": "KISA 보호나라",
+      "title": "SAP 제품 보안 업데이트 권고",
+      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73306",
+      "published": "2026-12-09",
+      "description": ""
     },
     {
       "source": "kisa",
@@ -155,22 +171,6 @@
       "title": "Spring 제품 보안 업데이트 권고",
       "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73298",
       "published": "2026-12-04",
-      "description": ""
-    },
-    {
-      "source": "kisa",
-      "sourceLabel": "KISA 보호나라",
-      "title": "OpenSSL 제품 보안 업데이트 권고",
-      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72340",
-      "published": "2026-12-02",
-      "description": ""
-    },
-    {
-      "source": "kisa",
-      "sourceLabel": "KISA 보호나라",
-      "title": "HPE 제품 보안 업데이트 권고",
-      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72339",
-      "published": "2026-12-02",
       "description": ""
     }
   ],
