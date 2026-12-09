@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T05:46:44.004Z",
+  "updatedAt": "2026-12-09T20:59:32.297Z",
   "sources": [
     {
       "source": "boannews",
@@ -13,6 +13,62 @@
     }
   ],
   "items": [
+    {
+      "source": "boannews",
+      "sourceLabel": "보안뉴스",
+      "title": "배경훈 부총리 “AI 보안 예산 늘릴 것”... 2026 정보보호 산업인의 밤",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147886",
+      "published": "2026-12-09 18:00:00",
+      "description": "“AI 분야 예산을 늘려 왔듯이 AI 보안 예산도 확대하겠습니다.”배경훈 부총리 겸 과학기술정보통신부 장관은 9일 정보보호산업인들이 모인 자리에서 이같이 약속했다.9일 과기정통부와 한국정보보호산업협회(회장 김진수)는 양재 엘타워에서 ‘2026 정보보호 산업인의 밤’ 행사를 개최했다.AI 시대 국가안보를 지탱하는 정보보호산업의 중요성을 강조하고, 산업계 종사자들의 노고를 격려하기 위한 자리다.‘정보보호산업이 만드는 모두가 안전한"
+    },
+    {
+      "source": "boannews",
+      "sourceLabel": "보안뉴스",
+      "title": "“침투부터 유출, 30분이면 충분했다... 보안 체계 전반 점검해야”",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147893",
+      "published": "2026-12-09 17:48:30",
+      "description": "“최초 침투부터 정보 유출까지 30분도 걸리지 않았다”장운영 금융보안원 팀장은 9일 포스코타워 역삼에서 개최한 ‘2026 하반기 침해사고 정보공유 세미나’에서 발표자로 나서 인공지능(AI) 에이전트를 활용한 공격 동향 및 대응 방안을 제시했다. 공격자가 AI 에이전트에 목표를 부여하면 스스로 공격 계획을 세우고 외부 자산 탐색부터 취약점 확인, 침투, 정보 탈취까지 연속적으로 수행할 수 있기 때문에 공격의 모든 과정에 드는 시"
+    },
+    {
+      "source": "boannews",
+      "sourceLabel": "보안뉴스",
+      "title": "웅진씽크빅, 개인정보 추가 유출 확인... 정보시스템 API 탈취 공격",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147892",
+      "published": "2026-12-09 17:26:22",
+      "description": "웅진씽크빅에서 개인정보 유출 사고가 발생했다.웅진씽크빅은 9일 홈페이지에 “스마트올 CP서비스에서 외부 공격으로 회원 개인정보가 일부 유출된 사실을 추가로 확인했다”고 공지했다.앞서 7일에도 웅진씽크빅은 3일 외부인이 API를 탈취해 개인정보를 조회했다고 밝힌 바 있다. 사고 발생 나흘 만에 개인정보 추가 유출이 확인된 것이다.이번에 유출된 항목은 회원 코드와 이름, 학년이다. 이메일과 휴대전화번호, 주민등록번호, 결제정보는 "
+    },
+    {
+      "source": "boannews",
+      "sourceLabel": "보안뉴스",
+      "title": "웅진프리드라이프 해킹 정황... 개인정보 유출 가능성",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147890",
+      "published": "2026-12-09 17:17:50",
+      "description": "상조 회사 웅진프리드라이프에서 해킹 정황이 발견돼 개인정보 유출 가능성이 제기됐다.웅진프리드라이프는 9일 공지를 내고 “7일 정보시스템에 대한 비정상적 외부 접근 정황을 확인했으며, 고객 개인정보를 보호하기 위해 즉시 필요한 보안조치를 실시하고 관련 사항을 조사 중”이라고 밝혔다.현재 고객 개인정보가 실제 유출됐는지는 확인되지 않았으나, 유출 가능성을 배제할 수 없다는 설명이다.웅진프리드라이프는 개인정보 유출 가능성을 전체 고"
+    },
+    {
+      "source": "boannews",
+      "sourceLabel": "보안뉴스",
+      "title": "“유출은 끝이 아니라 시작”... 다크웹 시장서 탈취 데이터 지속 거래",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147889",
+      "published": "2026-12-09 16:43:44",
+      "description": "기업 정보 유출 이후에도 후속 대응이 이어져야 한다는 진단이 나왔다. 탈취된 데이터나 계정, 내부 시스템 접근 권한 등은 다크웹을 통해 또 다른 공격자에게 판매될 수 있으며, 이미 공개된 데이터 역시 여러 경로로 반복적으로 재유통되기 때문이다.기업은 유출 이전에 자산을 미리 점검하고, 유출 사실이 확인되면 즉각적 조치를 취함과 동시에 다크웹 유통 정황을 지속적으로 파악하는 것이 중요해졌다.김다솜 넥스트증권 과장은 9일 ‘202"
+    },
+    {
+      "source": "boannews",
+      "sourceLabel": "보안뉴스",
+      "title": "렉스젠, AI 통합 영상분석 기술로 ‘2026 대한민국 기술대상’ 산업통상부 장관상 수상",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147888",
+      "published": "2026-12-09 16:30:56",
+      "description": "렉스젠(대표 안순현)이 ‘2026 대한민국 기술대상’에서 ‘시공간 메타데이터 기반 AI 경로 추론 및 다중 객체 재식별(Re-ID) 통합 영상분석 원천기술’로 산업통상부 장관상을 수상했다.여러 CCTV 영상에서 동일한 사람이나 차량을 재식별하고 객체 이동 방향과 카메라 설치 위치 등 시공간 정보를 바탕으로 이동 경로와 다음 출현 가능성이 높은 카메라를 추론하는 것이 핵심이다. 관제요원이 개별 카메라 영상을 일일이 확인하는 기존"
+    },
+    {
+      "source": "boannews",
+      "sourceLabel": "보안뉴스",
+      "title": "SOOP, 해킹으로 개인정보 유출... SQL인젝션에 당했다",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147887",
+      "published": "2026-12-09 15:26:20",
+      "description": "숲(SOOP)에서 SQL인젝션 공격으로 인한 해킹 탓에 개인정보가 유출되는 사고가 발생했다. 숲은 공지사항을 통해 “이달 6일 허가받지 않은 외부 공격자가 당사 시스템에 비정상적으로 접근해 일부 회원의 개인정보를 유출한 사실을 확인했다”고 밝혔다. 유출 경위를 보면 공격자는 6일 숲 공식 커머스 서비스 ‘숲토어’ 제휴 관리 기능의 보안 취약점(SQL 인젝션)을 악용해 데이터베이스에 비정상적으로 접근, 일부 회원의 개인정보를 외"
+    },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
@@ -38,60 +94,20 @@
       "description": "글로벌 사이버 보안 리더 카스퍼스키(한국지사장 이효은)는 우수한 성과를 인정받아, 보안뉴스와 시큐리티월드가 선정하는 ‘2026-2027 Global Security TOP 100’의 사이버 보안 대표 기업에 올랐다고 9일 밝혔다.‘Global Security TOP 100’은 국내 보안 전문 미디어인 보안뉴스와 시큐리티월드가 매년 물리 보안 및 사이버 보안 분야에서 우수한 성과를 창출한 국내외 기업 100곳을 선정해 인증하는 "
     },
     {
-      "source": "boannews",
-      "sourceLabel": "보안뉴스",
-      "title": "국민대 연구팀, 20년간 못 찾았던 국제 오픈소스 VPN 취약점 찾았다",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147881",
-      "published": "2026-12-09 11:13:42",
-      "description": "국민대학교 연구팀이 국제적으로 사용되는 오픈소스 가상사설망(VPN) 소프트웨어에서 20여년간 발견되지 않았던 취약점을 찾아냈다. 국민대학교 정보보안연구소(소장 이옥연) 위한샘 전임연구교수는 9일 오픈소스 VPN 솔루션 ‘스트롱스완’(strongSwan)에서 약 20년간 존재해 온 서비스 거부(DoS) 취약점(CVE-2026-132818)을 독립적으로 발견·보고했다고 밝혔다. 이와 관련 스트롱스완 프로젝트는 7일(현지시간) 보안"
+      "source": "kisa",
+      "sourceLabel": "KISA 보호나라",
+      "title": "TeamViewer 제품 보안 업데이트 권고",
+      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73309",
+      "published": "2026-12-09",
+      "description": ""
     },
     {
-      "source": "boannews",
-      "sourceLabel": "보안뉴스",
-      "title": "민간 부문 양자내성암호 체계 전환 가이드라인 나왔다",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147882",
-      "published": "2026-12-09 11:10:03",
-      "description": "기업 등 민간 분야 양자 보안 체계 전환을 위한 가이드라인이 나왔다.과학기술정보통신부와 한국인터넷진흥원(KISA)은 9일 서울 잠실 시그니엘에서 개최한 ‘2026년도 양자내성암호 전환 성과공유회’에서 ‘민간 양자내성암호 전환 가이드’ 초안을 배포했다. 민간 기업이 암호자산 식별과 분석, 전환 우선순위 선정, 실행계획 수립, 양자 암호 적용 및 검증 등 PQC 전환 전 과정을 체계적으로 추진할 수 있도록 단계별 수행 절차와 고려"
-    },
-    {
-      "source": "boannews",
-      "sourceLabel": "보안뉴스",
-      "title": "고객 기록 1400만 건 담긴 DB 뚫렸다... 호주 울워스, 멤버십 앱·웹 접속 막아",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147811",
-      "published": "2026-12-09 10:38:38",
-      "description": "호주 울워스그룹(Woolworths Group)은 4일(현지시각) 사이버 범죄자가 고객 데이터베이스에 무단으로 접근했다고 밝혔다. 이 데이터베이스엔 호주 회원·고객 기록 약 1400만 건이 담겨 있다. 실제 피해를 본 회원·고객 수는 아직 파악 중이다.범죄자가 접근한 정보는 이름과 생년월일, 주소, 이메일 주소, 전화번호, 멤버십 프로그램 에브리데이리워즈(Everyday Rewards) 카드 번호다. 회사는 신용카드·은행 정보"
-    },
-    {
-      "source": "boannews",
-      "sourceLabel": "보안뉴스",
-      "title": "[배종찬의 보안 빅데이터] LG에너지솔루션 ‘해킹 셧다운’의 뼈아픈 경고",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147877",
-      "published": "2026-12-09 10:29:59",
-      "description": "산업 현장에 전례 없는 사이버 공포가 현실로 닥쳤다. 국내 배터리 업계 1위인 LG에너지솔루션이 외부 사이버 공격을 받아 국내외 모든 생산시설의 가동을 전면 중단하는 초유의 사태가 발생한 것이다. 소셜 빅데이터 분석 플랫폼 썸트렌드(SomeTrend)가 사건 발생 직후인 2026년 12월 6일부터 7일까지 수집한 ‘LG엔솔’ 연관어 데이터를 살펴보면 이번 사태의 파장과 대중의 인식이 선명하게 드러난다. 연관어 지도의 중심에는 "
-    },
-    {
-      "source": "boannews",
-      "sourceLabel": "보안뉴스",
-      "title": "오내피플, 가족친화인증 재인증 획득 및 2029년까지 자격 유지",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147878",
-      "published": "2026-12-09 10:25:52",
-      "description": "개인정보보호 컴플라이언스 테크 기업 오내피플(대표 조아영)이 성평등가족부가 주관하는 가족친화인증 재인증 심사를 통과했다고 밝혔다. 2023년 최초 인증을 획득한 오내피플은 이번 재인증을 통해 2029년 11월 30일까지 가족친화기업 자격을 유지한다.가족친화인증은 ‘가족친화 사회환경의 조성 촉진에 관한 법률’에 따라 가족친화경영 체계를 구축하고 관련 제도를 모범적으로 운영하는 기업과 기관에 부여하는 제도다. 재인증은 근로기준 및"
-    },
-    {
-      "source": "boannews",
-      "sourceLabel": "보안뉴스",
-      "title": "비알인포텍-위트콘, AI 공공안전 기술제휴 “지역 맞춤형 자율관제로 국내외 시장 공략”",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147862",
-      "published": "2026-12-09 10:25:09",
-      "description": "물리보안 분야 공공사업 선도기업 비알인포텍(대표 오상록)과 AI 공공안전 전문기업 위트콘(대표 이황기)이 1일 차세대 지능형 물리보안 및 AI 관제 솔루션 고도화와 국내외 시장 공동 진출을 위한 전략적 기술제휴 협약(MOU)을 체결했다.이번 협약은 비알인포텍의 공공 물리보안 인프라 구축 역량·조달 경쟁력에 위트콘의 국산 NPU 및 비전언어모델(VLM) 기반 AI 영상분석·고속검색 기술을 결합해 ‘보는 관제’에서 ‘찾아주고 대응"
-    },
-    {
-      "source": "boannews",
-      "sourceLabel": "보안뉴스",
-      "title": "조달청, 2027년 혁신제품 시범구매에 1130억원 투입",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147865",
-      "published": "2026-12-09 10:24:13",
-      "description": "조달청(청장 백승보)이 인공지능(AI)과 로봇, 드론 등 첨단기술 제품의 공공시장 진입을 지원하기 위해 혁신제품 시범구매 및 실증사업을 확대한다.조달청은 2일 국회 본회의 의결을 거쳐 2027년도 예산이 올해보다 26.1% 증가한 3749억원으로 확정됐다고 밝혔다. 내년에는 혁신조달 강화와 공공조달 AI 전환, 공정한 조달시장 조성에 재정을 집중 투입한다.혁신제품 시범구매 예산은 올해보다 306억원 증가한 1130억원으로 확대"
+      "source": "kisa",
+      "sourceLabel": "KISA 보호나라",
+      "title": "MS 12월 보안 위협에 따른 정기 보안 업데이트 권고",
+      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73308",
+      "published": "2026-12-09",
+      "description": ""
     },
     {
       "source": "kisa",
@@ -154,22 +170,6 @@
       "sourceLabel": "KISA 보호나라",
       "title": "IBM 제품 보안 업데이트 권고",
       "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73300",
-      "published": "2026-12-04",
-      "description": ""
-    },
-    {
-      "source": "kisa",
-      "sourceLabel": "KISA 보호나라",
-      "title": "Django 제품 보안 업데이트 권고",
-      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73299",
-      "published": "2026-12-04",
-      "description": ""
-    },
-    {
-      "source": "kisa",
-      "sourceLabel": "KISA 보호나라",
-      "title": "Spring 제품 보안 업데이트 권고",
-      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73298",
       "published": "2026-12-04",
       "description": ""
     }
