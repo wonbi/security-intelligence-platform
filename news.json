@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T20:59:32.297Z",
+  "updatedAt": "2026-12-10T09:39:02.795Z",
   "sources": [
     {
       "source": "boannews",
@@ -16,82 +16,122 @@
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "배경훈 부총리 “AI 보안 예산 늘릴 것”... 2026 정보보호 산업인의 밤",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147886",
-      "published": "2026-12-09 18:00:00",
-      "description": "“AI 분야 예산을 늘려 왔듯이 AI 보안 예산도 확대하겠습니다.”배경훈 부총리 겸 과학기술정보통신부 장관은 9일 정보보호산업인들이 모인 자리에서 이같이 약속했다.9일 과기정통부와 한국정보보호산업협회(회장 김진수)는 양재 엘타워에서 ‘2026 정보보호 산업인의 밤’ 행사를 개최했다.AI 시대 국가안보를 지탱하는 정보보호산업의 중요성을 강조하고, 산업계 종사자들의 노고를 격려하기 위한 자리다.‘정보보호산업이 만드는 모두가 안전한"
+      "title": "대법원 포털 우회 접근... 비공개 판례 데이터 유출",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147918",
+      "published": "2026-12-10 18:05:55",
+      "description": "대법원 판례 검색 서비스가 해킹 당해 공개되지 않은 판례 속 개인정보가 유출됐다. 법원행정처는 “7일 사법정보공개포털 내 판례 검색 시스템 점검 과정에서 비공개 대상 판례 데이터가 정상적이지 않은 우회 경로로 외부에 노출·열람된 사실을 인지했다”고 10일 공지했다. 이번 사고로 2025년 1월 9일부터 2026년 6월 25일 사이 선고된 대법원 판례 21건이 열람됐다. 이들 문서엔 29명의 성명과 1명의 형선고 내역이 기재돼 "
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "“침투부터 유출, 30분이면 충분했다... 보안 체계 전반 점검해야”",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147893",
-      "published": "2026-12-09 17:48:30",
-      "description": "“최초 침투부터 정보 유출까지 30분도 걸리지 않았다”장운영 금융보안원 팀장은 9일 포스코타워 역삼에서 개최한 ‘2026 하반기 침해사고 정보공유 세미나’에서 발표자로 나서 인공지능(AI) 에이전트를 활용한 공격 동향 및 대응 방안을 제시했다. 공격자가 AI 에이전트에 목표를 부여하면 스스로 공격 계획을 세우고 외부 자산 탐색부터 취약점 확인, 침투, 정보 탈취까지 연속적으로 수행할 수 있기 때문에 공격의 모든 과정에 드는 시"
+      "title": "롯데ON 개인정보 ‘714만명’ 유출... 롯데멤버스 ‘고객번호’ 포함",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147917",
+      "published": "2026-12-10 17:37:07",
+      "description": "롯데쇼핑의 이커머스 플랫폼 롯데ON에서 외부의 비정상적인 시스템 호출과 불법 로그인으로 회원 약 714만명의 개인정보가 유출되는 대규모 침해사고가 발생했다.롯데ON은 10일 홈페이지 공지사항을 통해 “지난 12월 5일 오전 10시경 외부의 비정상적인 시스템 호출을 통한 불법 로그인이 발생해 고객 개인정보가 유출된 사실을 확인했다”고 밝혔다.이번 사고로 유출된 대상은 개인회원 약 714만명 규모다. 세부적으로는 본인 확인에 쓰이"
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "웅진씽크빅, 개인정보 추가 유출 확인... 정보시스템 API 탈취 공격",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147892",
-      "published": "2026-12-09 17:26:22",
-      "description": "웅진씽크빅에서 개인정보 유출 사고가 발생했다.웅진씽크빅은 9일 홈페이지에 “스마트올 CP서비스에서 외부 공격으로 회원 개인정보가 일부 유출된 사실을 추가로 확인했다”고 공지했다.앞서 7일에도 웅진씽크빅은 3일 외부인이 API를 탈취해 개인정보를 조회했다고 밝힌 바 있다. 사고 발생 나흘 만에 개인정보 추가 유출이 확인된 것이다.이번에 유출된 항목은 회원 코드와 이름, 학년이다. 이메일과 휴대전화번호, 주민등록번호, 결제정보는 "
+      "title": "정부, 국가 사이버안보 전략 수립... 국가 차원 AI 보안 모델 개발 추진",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147916",
+      "published": "2026-12-10 17:25:45",
+      "description": "정부가 국가 차원 사이버보안 인공지능(AI) 모델 개발을 추진하는 등 국가 사이버안보 대응 체계 강화에 나선다. 주요 기반 시설에 대한 사이버 보호와 위협 대응 역량을 높이고, 전문인력 및 보안산업 육성에도 투자를 확대할 계획이다.국가안보실은 10일 이 같은 내용을 담은 정부의 최상위 사이버안보 지침인 ‘국가사이버안보전략’을 수립했다고 밝혔다.이 전략은 국가정보원과 과학기술정보통신부, 외교부, 국방부 등이 공동으로 마련했다. "
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "웅진프리드라이프 해킹 정황... 개인정보 유출 가능성",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147890",
-      "published": "2026-12-09 17:17:50",
-      "description": "상조 회사 웅진프리드라이프에서 해킹 정황이 발견돼 개인정보 유출 가능성이 제기됐다.웅진프리드라이프는 9일 공지를 내고 “7일 정보시스템에 대한 비정상적 외부 접근 정황을 확인했으며, 고객 개인정보를 보호하기 위해 즉시 필요한 보안조치를 실시하고 관련 사항을 조사 중”이라고 밝혔다.현재 고객 개인정보가 실제 유출됐는지는 확인되지 않았으나, 유출 가능성을 배제할 수 없다는 설명이다.웅진프리드라이프는 개인정보 유출 가능성을 전체 고"
+      "title": "창립 40주년 한국정보시스템감사통제협회, 정기총회 개최... 신임 회장 이성중 박사",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147915",
+      "published": "2026-12-10 16:55:23",
+      "description": "한국정보시스템감사통제협회(ISACA Korea, 회장 나재훈)는 9일 서울 한국프레스센터에서 ‘창립 40주년 기념행사 및 2026년 정기총회’를 개최했다고 10일 밝혔다. 1986년 국제정보시스템감사통제협회(ISACA International)의 107번째 지부로 출범한 한국정보시스템감사통제협회는 지난 40년간 국내 정보시스템 감사, 통제, 보안 및 IT 거버넌스 분야 발전과 전문인력 양성, 국제 전문자격 저변 확대 활동을 펼"
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "“유출은 끝이 아니라 시작”... 다크웹 시장서 탈취 데이터 지속 거래",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147889",
-      "published": "2026-12-09 16:43:44",
-      "description": "기업 정보 유출 이후에도 후속 대응이 이어져야 한다는 진단이 나왔다. 탈취된 데이터나 계정, 내부 시스템 접근 권한 등은 다크웹을 통해 또 다른 공격자에게 판매될 수 있으며, 이미 공개된 데이터 역시 여러 경로로 반복적으로 재유통되기 때문이다.기업은 유출 이전에 자산을 미리 점검하고, 유출 사실이 확인되면 즉각적 조치를 취함과 동시에 다크웹 유통 정황을 지속적으로 파악하는 것이 중요해졌다.김다솜 넥스트증권 과장은 9일 ‘202"
+      "title": "[배종찬의 보안 빅데이터] 고객 신뢰 무참히 날려버린 페이코 해킹 사태",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147913",
+      "published": "2026-12-10 16:38:07",
+      "description": "수백만 이용자의 일상 속 결제와 신원 정보가 한꺼번에 흔들렸다는 점에서 이번 페이코 해킹 사태는 단순한 전산 오류를 넘어선 중대한 안보·금융 위기다. 국민 다수가 쓰는 간편결제 플랫폼의 방어선이 뚫리면서 디지털 금융 생태계 전반의 안전망에 거대한 구멍이 드러났다는 사실만으로도 사안의 무게는 결코 가볍지 않다.간편결제 플랫폼 페이코를 둘러싼 개인정보유출과 해킹 사고가 디지털 금융 전반에 깊은 충격을 남겼다. 썸트렌드(SomeTr"
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "렉스젠, AI 통합 영상분석 기술로 ‘2026 대한민국 기술대상’ 산업통상부 장관상 수상",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147888",
-      "published": "2026-12-09 16:30:56",
-      "description": "렉스젠(대표 안순현)이 ‘2026 대한민국 기술대상’에서 ‘시공간 메타데이터 기반 AI 경로 추론 및 다중 객체 재식별(Re-ID) 통합 영상분석 원천기술’로 산업통상부 장관상을 수상했다.여러 CCTV 영상에서 동일한 사람이나 차량을 재식별하고 객체 이동 방향과 카메라 설치 위치 등 시공간 정보를 바탕으로 이동 경로와 다음 출현 가능성이 높은 카메라를 추론하는 것이 핵심이다. 관제요원이 개별 카메라 영상을 일일이 확인하는 기존"
+      "title": "개인정보위, 중소기업에 유출 예방 기술 지원",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147914",
+      "published": "2026-12-10 16:35:51",
+      "description": "개인정보 보호에 기술적 어려움을 겪는 기업이나 기관이 개인정보보호위원회의 기술 지원을 받을 수 있게 된다.개인정보위는 10일 정부서울청사에서 개인정보 보호 관련 협단체 및 보안기업들과 개인정보 유출 긴급대응 기술지원 협의회를 개최했다. 개인정보 관련 기관과 기업과 함께 현장의 개인정보 유출 위험에 대한 기술 지원 방안을 논의했다. 개인정보위가 지난달 27일 발표한 유출 긴급대응 및 점검지원 체계 가동의 후속 조치다. 이날 행사"
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "SOOP, 해킹으로 개인정보 유출... SQL인젝션에 당했다",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147887",
-      "published": "2026-12-09 15:26:20",
-      "description": "숲(SOOP)에서 SQL인젝션 공격으로 인한 해킹 탓에 개인정보가 유출되는 사고가 발생했다. 숲은 공지사항을 통해 “이달 6일 허가받지 않은 외부 공격자가 당사 시스템에 비정상적으로 접근해 일부 회원의 개인정보를 유출한 사실을 확인했다”고 밝혔다. 유출 경위를 보면 공격자는 6일 숲 공식 커머스 서비스 ‘숲토어’ 제휴 관리 기능의 보안 취약점(SQL 인젝션)을 악용해 데이터베이스에 비정상적으로 접근, 일부 회원의 개인정보를 외"
+      "title": "KISA, 화이트햇스쿨 4기 412명 배출...누적 1444명 양성",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147910",
+      "published": "2026-12-10 16:05:32",
+      "description": "한국인터넷진흥원(KISA, 원장 이상중)과 과학기술정보통신부는 10일 판교에서 ‘화이트햇스쿨’ 4기 졸업식을 열고 수료생 412명을 배출했다. 올해 KISA 운영 체계로 바뀐 뒤 처음 열린 졸업식 현장에선 인공지능(AI) 시대 ‘착한 해커’의 역량과 내년 취약점 신고 제도 도입이 화두로 떠올랐다.화이트햇스쿨은 만 26세 이하 비재직 청년을 선발해 6개월간 이론과 실무 프로젝트, 심화 특강을 지원하는 중급 보안 교육 과정이다. "
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "경찰청-KISA, 병원 노린 랜섬웨어 ‘나이트스파이어’ 주의보",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147884",
-      "published": "2026-12-09 13:36:48",
-      "description": "경찰청, 한국인터넷진흥원(KISA), 한국사회보장정보원이 최근 국내 중소형 병·의원을 표적으로 삼은 신종 랜섬웨어 ‘나이트스파이어’(NightSpire) 확산에 대응해 위협 정보를 공개하고 보안 수칙 준수를 당부했다.조사 결과, 공격자들은 의료기관의 시스템 구축 및 IT 유지보수 업체를 먼저 해킹해 내부망에 침투한 뒤 원격제어프로그램을 심어 고객사인 병·의원으로 악성코드를 유포하는 수법을 썼다.파일 암호화뿐만 아니라 내부 데이"
+      "title": "초등교사 45만명 개인정보 유출... 교육 콘텐츠 기업 아이스크림미디어 과징금 17억원",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147911",
+      "published": "2026-12-10 15:55:27",
+      "description": "초등교사 등 45만명 규모의 개인정보 유출 사고가 난 교육 콘텐츠 기업 아이스크림미디어가 17억원의 과징금을 물게 됐다. 개인정보보호위원회는 전체회의를 열고 기본적 접근통제 조치를 소홀히 해 개인정보 보호법을 위반한 아이스크림미디어에 17억2000만원의 과징금을 부과하고 시정명령 및 처분사실 공표명령을 의결했다고 10일 밝혔다. 아이스크림미디어는 초등교사를 대상으로 교과서 연계 자료 등 수업 준비 및 교수·학습 활동에 필요한 "
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "발전소 가동엔 영향 없다지만... 미국 전력 기업 NRG에너지 고객 정보 빠져나가",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147843",
-      "published": "2026-12-09 12:55:04",
-      "description": "미국 전력 기업 NRG에너지(NRG Energy)에서 고객 정보가 외부로 빠져나갔다. 회사는 발전소 가동과 고객 서비스에는 영향이 없다고 밝혔다.NRG는 최근 미국 증권거래위원회(SEC)에 낸 공시에서 권한 없는 제3자가 일부 고객 정보를 포함한 회사 데이터를 손에 넣은 사실을 최근 알게 됐다고 밝혔다.회사는 사고를 파악한 뒤 사이버 대응 절차를 가동하고 외부 보안 전문가를 불러 조사에 나섰으며 시스템 보안을 강화했다. 지금까"
+      "title": "패치 하루 만에 공격 시도 잇따라... 마이크로소프트 ASP.NET 결함 ‘NemesIIS’ 노려",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147902",
+      "published": "2026-12-10 15:30:00",
+      "description": "마이크로소프트가 8일 정기 보안 업데이트로 고친 ASP.NET 결함 ‘NemesIIS’를 노린 공격 시도가 하루도 안 돼 나타났다. 보안 위협 분석 기업 프레비디언(Previdian)은 9일 자사 미끼 서버(허니팟)에 이 결함을 겨냥한 요청 56건이 들어왔다고 밝혔다. 요청은 10개 IP 주소에서 왔고, 이 가운데 54건이 공격 시도였다.결함은 윈도 웹서버 IIS에서 돌아가는 닷넷 프레임워크 기반 ASP.NET에 있다. 조작한"
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "카스퍼스키, ‘2026-2027 Global Security TOP 100’ 사이버 보안 리더 선정",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147880",
-      "published": "2026-12-09 11:14:10",
-      "description": "글로벌 사이버 보안 리더 카스퍼스키(한국지사장 이효은)는 우수한 성과를 인정받아, 보안뉴스와 시큐리티월드가 선정하는 ‘2026-2027 Global Security TOP 100’의 사이버 보안 대표 기업에 올랐다고 9일 밝혔다.‘Global Security TOP 100’은 국내 보안 전문 미디어인 보안뉴스와 시큐리티월드가 매년 물리 보안 및 사이버 보안 분야에서 우수한 성과를 창출한 국내외 기업 100곳을 선정해 인증하는 "
+      "title": "인증 없이 데이터 읽고 바꿀 수도... SAP, 위험도 만점 결함 2개 등 12월 보안 패치",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147870",
+      "published": "2026-12-10 14:34:32",
+      "description": "SAP가 최근 12월 정기 보안 업데이트를 내놨다. 신규·갱신 보안 노트는 모두 38건이다. 이 가운데 8건은 최고 등급 결함을 다루고, 2건은 위험도 점수가 만점이다.위험도가 만점인 결함 하나는 SAP 커머스 클라우드의 양식 기능(yForms)에서 나왔다. 권한 확인 절차가 빠져 있어 특정 모듈을 켜고 외부 접속을 열어 둔 경우 공격자가 로그인하지 않고도 악용할 수 있다. 다른 하나는 SAP 비즈니스 기술 플랫폼(BTP) 키"
+    },
+    {
+      "source": "kisa",
+      "sourceLabel": "KISA 보호나라",
+      "title": "Node.js 제품 보안 업데이트 권고",
+      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73317",
+      "published": "2026-12-10",
+      "description": ""
+    },
+    {
+      "source": "kisa",
+      "sourceLabel": "KISA 보호나라",
+      "title": "Adobe 제품 보안 업데이트 권고",
+      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73316",
+      "published": "2026-12-10",
+      "description": ""
+    },
+    {
+      "source": "kisa",
+      "sourceLabel": "KISA 보호나라",
+      "title": "MongoDB 제품 보안 업데이트 권고",
+      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73315",
+      "published": "2026-12-10",
+      "description": ""
+    },
+    {
+      "source": "kisa",
+      "sourceLabel": "KISA 보호나라",
+      "title": "Linux 제품 보안 업데이트 권고",
+      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73314",
+      "published": "2026-12-10",
+      "description": ""
+    },
+    {
+      "source": "kisa",
+      "sourceLabel": "KISA 보호나라",
+      "title": "Fortinet 제품 보안 업데이트 권고",
+      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73310",
+      "published": "2026-12-10",
+      "description": ""
     },
     {
       "source": "kisa",
@@ -131,46 +171,6 @@
       "title": "Atlassian 제품 보안 업데이트 권고",
       "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73305",
       "published": "2026-12-08",
-      "description": ""
-    },
-    {
-      "source": "kisa",
-      "sourceLabel": "KISA 보호나라",
-      "title": "Microsoft 제품 보안 업데이트 권고",
-      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73304",
-      "published": "2026-12-08",
-      "description": ""
-    },
-    {
-      "source": "kisa",
-      "sourceLabel": "KISA 보호나라",
-      "title": "NVIDIA 제품 보안 업데이트 권고",
-      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73303",
-      "published": "2026-12-07",
-      "description": ""
-    },
-    {
-      "source": "kisa",
-      "sourceLabel": "KISA 보호나라",
-      "title": "TeamViewer 제품 보안 업데이트 권고",
-      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73302",
-      "published": "2026-12-04",
-      "description": ""
-    },
-    {
-      "source": "kisa",
-      "sourceLabel": "KISA 보호나라",
-      "title": "Veeam 제품 보안 업데이트 권고",
-      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73301",
-      "published": "2026-12-04",
-      "description": ""
-    },
-    {
-      "source": "kisa",
-      "sourceLabel": "KISA 보호나라",
-      "title": "IBM 제품 보안 업데이트 권고",
-      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73300",
-      "published": "2026-12-04",
       "description": ""
     }
   ],
