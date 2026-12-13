@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:48:40.012Z",
+  "updatedAt": "2026-12-13T05:57:54.334Z",
   "sources": [
     {
       "source": "boannews",
@@ -13,6 +13,22 @@
     }
   ],
   "items": [
+    {
+      "source": "boannews",
+      "sourceLabel": "보안뉴스",
+      "title": "클라우드플레어, 저작권 차단 명령에 벨기에에서 1.1.1.1 철수",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147933",
+      "published": "2026-12-13 12:15:00",
+      "description": "클라우드플레어가 2027년 1월 2일부터 벨기에에서 공개 도메인네임시스템(DNS) 서비스 ‘1.1.1.1’ 제공을 중단한다고 10일(현지시각) 밝혔다. 저작권 침해 사이트를 DNS에서 차단하라는 벨기에 법원 명령을 따르지 않으면 하루 10만유로씩 벌금을 물어야 하기 때문이다.DNS는 웹 주소를 컴퓨터가 쓰는 IP 주소로 바꿔 주는 인터넷 전화번호부다. 1.1.1.1은 클라우드플레어가 무료로 운영하는 공개 DNS로, 개인정보 보"
+    },
+    {
+      "source": "boannews",
+      "sourceLabel": "보안뉴스",
+      "title": "결함 공개 직후 미끼 서버에 날아든 악성 요청... 이반티 ITSM 겨냥 공격 시도 포착",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=147898",
+      "published": "2026-12-13 11:41:56",
+      "description": "이반티의 IT 서비스 관리 소프트웨어(ITSM)를 노린 공격 시도가 결함 공개 직후 포착됐다. 보안 위협 분석 기업 프레비디언(Previdian)은 9일 세계 곳곳에서 운영하는 미끼 서버(허니팟)에서 이 같은 시도를 잡아냈다고 밝혔다. 이반티가 8일 내놓은 12월 보안 업데이트에서 위험도 점수 만점을 받은 결함을 공개한 바로 뒤다.미끼 서버는 해커를 끌어들이려고 실제 제품처럼 꾸며 둔 서버다. 이번엔 이반티 ITSM처럼 꾸민 "
+    },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
@@ -84,22 +100,6 @@
       "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73324",
       "published": "2026-12-12",
       "description": ""
-    },
-    {
-      "source": "boannews",
-      "sourceLabel": "보안뉴스",
-      "title": "[2026 웹방화벽 리포트] AI·API 공격 파고 맞서 진화하는 웹방화벽... 이제 웹 보안 지능형 플랫폼",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147883",
-      "published": "2026-12-11 21:19:28",
-      "description": "10월 금융권은 패닉에 빠졌다. 신한은행과 KB국민은행, 하나은행 등 주요 시중 은행에서 AI 자동화 도구 ‘아르텍스’(ARTEX)를 이용한 공격으로 고객 및 직원 정보가 유출되는 사고가 잇달아 터졌다.공격은 단 몇일 사이 BNK부산은행과 예가람저축은행, 현대캐피탈 등 금융업권 전반으로 번졌다. 금융위원회는 16개 금융사에서 약 10만건의 개인정보가 새나간 것으로 파악했다.금융사 핵심 시스템이 아니라 대출 모집인을 위한 조회 "
-    },
-    {
-      "source": "boannews",
-      "sourceLabel": "보안뉴스",
-      "title": "한국정보처리학회‘2026년 운당학술상 시상식 및 송년회’ 개최... 이성환 고려대 교수 수상",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147955",
-      "published": "2026-12-11 18:27:45",
-      "description": "이성환 고려대 인공지능학과 교수가 한국정보처리학회 운당학술대상을 수상했다. 한국정보처리학회가 주관하고 재단법인 미래와 소프트웨어가 후원하는 ‘2026년 운당학술상 시상식 및 송년회’가 11일 서울 마곡 시스원 컨퍼런스홀에서 열렸다.운당학술상은 우리나라 최초 IT서비스 기업 KCC정보통신 창업자인 운당(雲堂) 이주용 회장의 업적을 기려 2021년 제정된 포상으로, 정보기술 관련 학회 중 최고 권위를 자랑한다. 재단법인 미래와 소"
     },
     {
       "source": "kisa",
