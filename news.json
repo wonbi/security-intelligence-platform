@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:52:54.053Z",
+  "updatedAt": "2026-12-17T13:05:57.069Z",
   "sources": [
     {
       "source": "boannews",
@@ -13,6 +13,70 @@
     }
   ],
   "items": [
+    {
+      "source": "boannews",
+      "sourceLabel": "보안뉴스",
+      "title": "보험 상담도 신규 가입도 차질 빚은 올스테이트... 원인으로 AI 사이버 공격 지목",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=148056",
+      "published": "2026-12-17 18:00:00",
+      "description": "미국 보험사 올스테이트가 11월에 시작된 전산 장애의 원인으로 인공지능(AI)을 이용한 사이버 공격을 지목했다. 회사는 15일(현지시각) 미국 증권거래위원회(SEC)에 낸 공시에서 11월 18일 이후 자사 전산망에서 수상한 활동을 발견했고 현재 이를 AI 기반 사이버 공격으로 보고 있다고 밝혔다.업무 차질은 공격에 대응하는 과정에서 생겼다. 올스테이트는 사고 대응 절차를 가동하면서 애플리케이션을 중단하고 일부 시스템의 접속을 "
+    },
+    {
+      "source": "boannews",
+      "sourceLabel": "보안뉴스",
+      "title": "시놀로지, 한국 매출 30% 증가 속 영상보안 부문 4배 성장",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=148074",
+      "published": "2026-12-17 16:56:00",
+      "description": "글로벌 스토리지 및 데이터 관리 솔루션 기업 시놀로지(Synology)가 AI 시대에 대응해 기업의 데이터 인프라 전반으로 사업 영역을 확장하고 있다.시놀로지는 12월 17일 서울 파르나스에서 기자간담회를 열고 올해 사업 성과와 향후 시장 전략을 공유했다. 이날 시놀로지는 데이터 저장·관리와 데이터 보호, 비즈니스 생산성, 영상보안 등 4가지 영역을 중심으로 데이터 인프라 재설계 방향을 제시했다.올해 시놀로지의 한국 시장 매출"
+    },
+    {
+      "source": "boannews",
+      "sourceLabel": "보안뉴스",
+      "title": "안산시, 빅데이터·AI 기반 지능형 안심귀가 방범시스템 구축",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=148076",
+      "published": "2026-12-17 16:55:29",
+      "description": "김현 국회의원(안산시 을)이 시민의 생활안전과 보행환경 개선을 위해 확보한 특별교부세가 실질적인 현장 인프라로 이어졌다. 안산시는 이 예산을 투입해 빅데이터와 인공지능(AI) 기반 지능형 안심귀가 방범시스템을 구축했다.이번 시스템에는 안산 소재 영상감시장치 전문기업 지인테크의 지능형 영상감시 솔루션이 적용됐다. 기존 CCTV의 단순 촬영·저장 방식을 넘어 빅데이터로 범죄위험 지역을 예측하고, AI 카메라가 현장의 범죄 의심 이"
+    },
+    {
+      "source": "boannews",
+      "sourceLabel": "보안뉴스",
+      "title": "한화비전, 에코바디스 ‘골드’ 등급 획득",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=148075",
+      "published": "2026-12-17 16:55:00",
+      "description": "한화비전은 글로벌 ESG(환경·사회·지배구조) 평가 기관 에코바디스(EcoVadis)가 실시한 ‘2026년 지속가능성 평가’에서 상위 5% 이내 기업에 부여되는 ‘골드’(Gold) 등급을 획득했다고 17일 밝혔다.2007년 프랑스에서 설립된 에코바디스는 전 세계 180여개국 17만개 이상 기업을 대상으로 △환경 △노동 및 인권 △윤리 △지속가능한 조달 등 4개 분야의 정책·이행·성과를 종합 심사하는 세계 최대 규모 평가 기관이"
+    },
+    {
+      "source": "boannews",
+      "sourceLabel": "보안뉴스",
+      "title": "해킹 포럼도 털렸다?... 경쟁 포럼서 데이터 유출 주장",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=148073",
+      "published": "2026-12-17 16:40:00",
+      "description": "국내외 침해사고가 잇따라 발생하는 가운데 탈취한 데이터를 불법적으로 거래하는 해킹 포럼에서도 회원들의 데이터가 유출되는 역설적인 상황이 빚어졌다.17일 외신, 보안업계 등에 따르면 이달 초순께 인기 해킹 포럼 ‘브리치포럼스’(Breachforums) 파생 포럼과 ‘다크포럼스’(Darkforums) 등에서 회원 개인정보를 유출했다는 주장이 제기됐다. 9일 pwn포럼스에서 활동하는 AIduin이라는 닉네임의 유저는 ‘브리치포럼스 "
+    },
+    {
+      "source": "boannews",
+      "sourceLabel": "보안뉴스",
+      "title": "또 발생한 공급망 사고... 기업교육 플랫폼 ‘겟스마트’ 개인정보 유출",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=148072",
+      "published": "2026-12-17 15:55:02",
+      "description": "기업용 학습관리시스템(LMS) 및 HRD 플랫폼을 운영하는 겟스마트가 개인정보 유출 사실을 공지했다. 겟스마트의 교육 서비스를 도입한 고객사 임직원 정보는 물론 제휴·위탁 연계 서비스로의 파급 여부가 주목된다.겟스마트가 12월 16일 게시한 개인정보 유출 안내 및 사과문에 따르면, 외부 공격자는 12월 13일 오후 11시 17분부터 14일 오전 10시 11분까지 약 11시간 동안 교육 플랫폼 관리자 영역 등에 비정상 접근을 시"
+    },
+    {
+      "source": "boannews",
+      "sourceLabel": "보안뉴스",
+      "title": "더스텔스랩, 세미나 통해 AI 기반 전자기기 부정행위 탐지 기술 선보여",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=148071",
+      "published": "2026-12-17 15:10:27",
+      "description": "더스텔스랩과 글로벌티에쓰시엠그룹이 17일 서울 여의도 FKI타워에서 ‘2026 AI 기반 전자기기 부정행위 탐지 기술 세미나’를 열고 관련 기술을 선보였다. 이번 세미나는 시험 시행기관의 혼선을 해소하고 표준 대응 매뉴얼을 제시하기 위해 마련됐다. 자격검정·시험평가기관, 시·도교육청, 대학 및 범정부 수능부정행위대응 태스크포스(TF) 관계자 등을 대상으로 오전과 오후로 나뉘어 총 3회 진행됐다.안교승 더스텔스랩 대표이사는 인사"
+    },
+    {
+      "source": "boannews",
+      "sourceLabel": "보안뉴스",
+      "title": "태블릿에 갑자기 뜬 정부의 경고창... 독일, 악성코드 감염 직접 알린다",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=148059",
+      "published": "2026-12-17 15:00:00",
+      "description": "독일 연방정보보안청(BSI)이 16일(현지시각)부터 악성코드에 감염된 안드로이드 기기에 직접 경고창을 띄우고 있다. BSI가 피해자의 기기 화면으로 감염 사실을 알리는 것은 처음이다.대상은 ‘키나두’에 감염된 기기다. 키나두는 안드로이드용 악성코드로, 주로 잘 알려지지 않은 제조사의 저가 태블릿에 판매 전부터 깔려 있다. 새로 산 제품이 이미 감염돼 있을 수 있다는 뜻이다.키나두가 위험한 것은 다른 악성코드를 불러들이는 통로가"
+    },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
@@ -30,68 +94,12 @@
       "description": "우리은행도 해킹으로 개인정보 1만4000건이 유출된 것으로 파악됐다.17일 우리은행은 사내 제휴서비스 신청 시스템이 해킹돼 신청인 738건, 은행 직원 1만3437건 등 총 1만4 175건의 개인정보가 유출됐다고 밝혔다.유출된 정보는 △이름 △사용자 ID △전화번호 △이메일 주소 등이다. 주민등록번호나 금융정보는 유출되지 않았다는 게 은행 측 설명이다.이번 공격은 앞선 금융권 해킹 사례와 마찬가지로 AI 기술이 활용된 것으로 "
     },
     {
-      "source": "boannews",
-      "sourceLabel": "보안뉴스",
-      "title": "SC제일은행 고객 정보 236명 유출... 인터넷뱅킹 부가서비스 노린 해킹",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=148068",
-      "published": "2026-12-17 13:47:19",
-      "description": "금융권에서 해킹 사고가 계속되고 있다. 우리은행에 이어 SC제일은행에도 인터넷뱅킹 부가서비스에서 고객 236명의 정보가 유출되는 사고가 발생했다.SC제일은행은 17일 공지사항을 통해 “13일 저녁 SC제일은행 인터넷뱅킹 부가서비스에 비정상적인 조회 시도가 있었다”며 “당행은 14일 사고를 인지했으며, 일부 고객 인터넷뱅킹 이용자 번호, 입출금 계좌번호가 유출된 사실을 확인했다”고 밝혔다.현재까지 파악된 유출 규모는 236명이며"
-    },
-    {
-      "source": "boannews",
-      "sourceLabel": "보안뉴스",
-      "title": "성탄절 장보기 덮친 사이버 공격... 호주 울워스 온라인 쇼핑, 새해 전엔 못 연다",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=148060",
-      "published": "2026-12-17 13:00:00",
-      "description": "호주 대형 슈퍼마켓 울워스가 사이버 공격 여파로 온라인 쇼핑을 새해 전에 재개하지 못한다. 어맨다 바드웰(Amanda Bardwell) 울워스그룹 최고경영자는 16일(현지시각) 고객 안내문에서 이같이 밝히고 안전을 확인한 서비스부터 차례로 다시 열겠다고 했다.울워스는 12월 초 공격을 받았다. 4일 멤버십 앱 ‘에브리데이 리워즈’가 멈췄고 8일부터는 온라인 주문을 배송하지 못했다. 바드웰은 “고객의 개인정보를 보호하고 네트워크"
-    },
-    {
-      "source": "boannews",
-      "sourceLabel": "보안뉴스",
-      "title": "KISA·현대해상, 부산 지역 중소기업 보안 역량 강화 지원",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=148055",
-      "published": "2026-12-17 12:00:00",
-      "description": "한국인터넷진흥원(KISA)과 현대해상화재보험(현대해상)이 부산 지역 중소기업 보안 역량 강화를 위해 힘을 모은다.KISA와 현대해상은 17일 부산권 중소기업의 사이버보안 역량 강화와 사이버보안 보험 가입 지원을 위한 업무협약을 체결했다고 밝혔다. 최근 인공지능(AI)을 악용한 해킹 공격 위협이 커진 데 따른 것이다. 중소기업은 정보보호 전문 인력과 예산 부족으로 침해사고 예방과 피해 복구에 어려움이 있다고 양 기관은 판단했다."
-    },
-    {
-      "source": "boannews",
-      "sourceLabel": "보안뉴스",
-      "title": "​​​​​​​국민 5명 중 1명은 토스 ‘페이스페이’로 결제",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=148065",
-      "published": "2026-12-17 11:37:54",
-      "description": "국민 5명 중 1명이 토스의 얼굴 인식 결제 서비스 ‘페이스페이‘로 결제한다. 17일 토스(운영사 비바리퍼블리카, 대표 이승건)는 얼굴 인식 결제 서비스 ‘페이스페이‘의 누적 가입자가 1000만 명을 넘었다고 밝혔다. 토스 누적 가입자(3000만 명) 3명 중 1명에 해당하는 수치다.국내에서는 2019년부터 여러 기업이 얼굴결제 상용화에 나섰지만, 누적 가입자 1000만 명을 넘어선 것은 토스 페이스페이가 처음이라는 게 토스 "
-    },
-    {
-      "source": "boannews",
-      "sourceLabel": "보안뉴스",
-      "title": "로그인 없이 방화벽 최고 권한 내준다... 시스코 VPN 결함, 이미 공격에 악용",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=148054",
-      "published": "2026-12-17 11:30:00",
-      "description": "시스코 방화벽의 가상사설망(VPN) 기능에서 위험도가 가장 높은 등급의 결함이 나왔다. 공격자가 로그인하지 않고도 장비를 통째로 장악할 수 있는 결함이다. 시스코는 16일(현지시각) 보안 권고를 내고 이 결함이 실제 공격에 악용된 사실을 11월에 알게 됐다고 밝혔다.결함이 발견된 제품은 ‘시큐어 파이어월’ ASA와 FTD 소프트웨어다. 기업이 내부망 입구에 두고 외부 침입을 막는 방화벽에 들어간다. 결함 번호는 CVE-2026"
-    },
-    {
-      "source": "boannews",
-      "sourceLabel": "보안뉴스",
-      "title": "6G·AI·양자 시대 모바일 인터넷 보안 미래 조망... 10주년 맞은 모비섹(MobiSec) 2026",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=148066",
-      "published": "2026-12-17 11:21:37",
-      "description": "6G 통신과 AI, 양자 기술의 물결 속에서 모바일 보안의 미래를 대비하기 위해 글로벌 산학연 전문가들이 모였다. 제10회 모바일인터넷보안 국제학술대회( MobiSec 2026: The 10th KIISC International Conference on Mobile Internet Security)가 15-17일 대만 타이중에서 열렸다.한국정보보호학회가 주최하고 한국전자통신연구원(ETRI), 한국정보보호학회 6G보안연구회, "
-    },
-    {
-      "source": "boannews",
-      "sourceLabel": "보안뉴스",
-      "title": "윈스테크넷·딥포인트, 앤트로픽 CVP 심사 통과... 레드팀·디펜스 권한 획득",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=148063",
-      "published": "2026-12-17 10:57:34",
-      "description": "윈스테크넷(대표 김보연)과 자회사 딥포인트가 글로벌 인공지능(AI) 기업 앤트로픽의 사이버보안 검증 프로그램(CVP) 심사를 통과하면서 고성능 AI 활용 기반을 확보했다. 윈스테크넷과 AI 위협탐지·대응 전문기업 자회사 딥포인트는 앤트로픽 CVP 심사를 통과했다고 17일 밝혔다. CVP는 앤트로픽이 사이버보안 분야의 전문성과 활용 목적 등을 검토해 관련 조직에 고도화된 AI 모델의 활용 권한을 부여하는 프로그램이다. 이번 심사"
-    },
-    {
-      "source": "boannews",
-      "sourceLabel": "보안뉴스",
-      "title": "990억원 투입... 2029년 국산 양자컴퓨터 내놓는다",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=148064",
-      "published": "2026-12-17 10:53:12",
-      "description": "2029년 국산 양자 컴퓨터 제조를 위한 990억원 규모 민관 프로젝트가 막을 올렸다. 과학기술정보통신부는 17일 서울 반얀트리호텔에서 ‘7대 시드(SEED)’ 양자 산업계 간담회를 열고 ‘국산 양자컴퓨터 그랜드 제조챌린지’ 시행 계획을 밝혔다. 정부가 지난해 국가 미래 먹거리 창출을 위해 발표한 ‘7대 SEED’ 분야 중 하나인 양자 분야에서 기술 산업화와 민관 협력을 촉진한다는 방침이다. 국산 양자컴퓨터 그랜드 제조챌린지는"
+      "source": "kisa",
+      "sourceLabel": "KISA 보호나라",
+      "title": "Cisco 제품 보안 업데이트 권고",
+      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73331",
+      "published": "2026-12-17",
+      "description": ""
     },
     {
       "source": "kisa",
@@ -162,14 +170,6 @@
       "sourceLabel": "KISA 보호나라",
       "title": "Microsoft 제품 보안 업데이트 권고 (Microsoft IIS, CVE-2026-105519)",
       "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73321",
-      "published": "2026-12-11",
-      "description": ""
-    },
-    {
-      "source": "kisa",
-      "sourceLabel": "KISA 보호나라",
-      "title": "GeoServer 제품 보안 업데이트 권고",
-      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73320",
       "published": "2026-12-11",
       "description": ""
     }
