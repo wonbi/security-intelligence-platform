@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:28:55.030Z",
+  "updatedAt": "2026-12-24T10:24:05.993Z",
   "sources": [
     {
       "source": "boannews",
@@ -16,82 +16,98 @@
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "금보원, 금융보안 수준진단 프레임워크 고도화한다... “AI 확대·보안 위협 대응”",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=148219",
-      "published": "2026-12-24 09:57:48",
-      "description": "AI 활용 확대와 보안 위협 고도화, 망분리 규제 개선 등이 맞물리면서 금융보안원이 급변하는 금융 환경에 대응해 금융보안 수준진단 프레임워크 고도화에 착수했다. 금융보안원은 24일 금융회사가 위험평가에 기반한 자율적 보안체계를 갖출 수 있도록 금융보안원이 자체 개발한 금융보안 수준진단 프레임워크를 고도화할 계획이라고 밝혔다. 금융보안 수준진단은 금융사가 자사 보안 수준을 객관적으로 측정하고 미흡한 부분을 스스로 개선하도록 지원"
+      "title": "랜섬웨어 ‘건라’, 커리어넷 내부 데이터 공개... 개인 회원 정보 포함",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=148240",
+      "published": "2026-12-24 17:37:32",
+      "description": "SGI서울보증, 인하대 등을 공격했던 랜섬웨어 조직 ‘건라’(GUNRA)가 한국직업능력연구원이 운영하는 진로·진학 정보 플랫폼 커리어넷을 공격, 내부 데이터·회원 개인정보를 탈취했다. 협상 기한이 지나자 자신들이 탈취했다고 주장하는 50GB 규모 데이터 중 개인정보가 포함된 샘플 데이터를 공개했다. 24일  취재를 종합하면 건라는 최근 커리어넷 내부 데이터 및 개인회원 정보를 캡처한 이미지 6장을 자신들의 다크웹 유출 전용 사"
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "이반티 “ITSM 고객 자격증명 모두 바꿔야”... 마이크로소프트 “AI 공격 도구로 자동화”",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=148187",
-      "published": "2026-12-24 09:37:00",
-      "description": "이반티(Ivanti)의 클라우드 IT 서비스 관리(ITSM) 플랫폼을 노린 공격이 AI 공격 도구로 자동화됐다는 분석이 나왔다. 마이크로소프트는 21일(현지시각) 이 공격 활동에 ‘스톰-3429(Storm-3429)’라는 이름을 붙여 추적하고 있다고 밝혔다. 이반티는 22일 모든 상용 고객에게 ITSM에 맡긴 자격증명을 유출된 것으로 보고 바꾸라고 권고했다.ITSM은 기업의 전산 지원 업무를 관리하는 서비스다. 마이크로소프트에"
+      "title": "공공부문 데이터 회복성 강화... 코넥시·정보통신행정연구원, 데이터 재해복구 공동사업 추진",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=148239",
+      "published": "2026-12-24 17:27:28",
+      "description": "분산형 데이터 재해복구 솔루션 기업 코넥시(대표 최영일)는 정보통신행정연구원(대표 원성만)과 공공기관 및 민간기업 사이버보안과 개인정보 보호, 재해복구 체계 강화를 위한 업무협약(MOU)을 체결했다고 24일 밝혔다.이번 협약은 코넥시가 보유한 분산형 데이터 재해복구 플랫폼 ‘데이타크’(DatArk)와 정보통신행정연구원의 사이버보안 및 개인정보 보호 컨설팅 역량을 결합해 기관과 기업의 실질적 재해복구 능력을 강화하고, 정보보호 "
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "[인터뷰] 영상보안 넘어 AIoT로 영토 넓히는 유니뷰, 3대 신사업 전략은?",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=148183",
-      "published": "2026-12-24 09:31:39",
-      "description": "글로벌 AIoT 솔루션 전문기업 유니뷰(Uniview)가 한국 시장 진출 10주년을 맞아 영상보안을 넘어 스마트홈, 스포츠, 디스플레이 등으로 사업 영역을 확대한다. 유니뷰는 지난 12월 7일 서울 여의도 페어몬트 앰배서더 서울에서 열린 ‘2026 유니뷰 코리아 서밋’에서 AIoT 기반 신사업과 한국 시장 현지화 전략을 공개했다. 현장에서 유니뷰의 주요 신사업을 이끄는 3명의 사업부 책임자를 만나 핵심 기술과 차별화 전략, 국"
+      "title": "ZKTeco, 33개 독립 감지 구역 지원하는 워크스루형 금속 탐지기 ‘ZK-D3180’ 출시",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=148235",
+      "published": "2026-12-24 16:20:18",
+      "description": "글로벌 보안 솔루션 기업 ZKTeco가 다수 인원의 신속한 통과와 정밀 금속 탐지를 지원하는 워크스루(Walk-Through)형 스마트 문형 금속 탐지기 ‘ZK-D3180’을 출시했다.ZK-D3180은 별도의 개별 검색 절차 없이 게이트를 걸어 통과하는 방식으로 금속 물체를 감지하는 보안검색 장비다. 최대 33개의 독립 감지 구역과 500단계 감도 조절 기능을 지원해 신체 어느 위치에서 금속이 감지됐는지 정밀하게 파악한다.워크"
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "부럽다, 보안전문 VC... 이스라엘 ‘맑은 윗물’ 투자생태계 [K-시큐리티 글로벌도약-강국동향②]",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=148209",
-      "published": "2026-12-24 09:02:07",
-      "description": "이스라엘계 사이버 보안 기업 시에라(Cyera)는 2025년 한 해에만 시리즈E, F를 성공해 총 9억4000만 달러를 유치, 글로벌 사이버 보안 기업들 중 압도적 투자 유치액 1위다. 심지어 이달 초 시리즈H로 10억달러를 또 유치해 기업가치가 120억달러에서 200억달러로 뛰었다.이미 수십조원에 달하는 기업가치를 지니고도 한 해에만 조단위의 투자를, 그것도 잇따라 유치하는 이런 성과는 우리에겐 먼 꿈일까?이스라엘계 보안 기"
+      "title": "시큐브, AI 기반 안티랜섬웨어 ‘rGRIFFIN 3.0’ 보안기능확인서 획득",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=148237",
+      "published": "2026-12-24 16:19:52",
+      "description": "시큐브(대표 이규호)가 AI 기반 안티랜섬웨어 솔루션 ‘알그리핀 3.0’(rGRIFFIN 3.0)의 윈도우(Windows) 및 리눅스(Linux) 버전에 대한 보안기능확인서를 획득했다고 23일 밝혔다.알그리핀 3.0은 기존 행위 기반 탐지 기능을 고도화하고 AI 기반 랜섬웨어 탐지 에이전트를 새롭게 탑재한 제품이다. 이번 리눅스 버전 개발과 보안기능확인서 획득을 통해 윈도우와 리눅스 운영체제를 모두 지원하는 랜섬웨어 대응 솔루"
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "한은 “양자 컴퓨터 상용화 전 AI가 먼저 금융 암호체계 위협”... PQC 전환 등 대응 주문",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=148207",
-      "published": "2026-12-23 17:36:37",
-      "description": "한국은행이 인공지능(AI) 기반 사이버 위협과 암호체계 무력화 우려가 금융안정의 새로운 리스크로 급부상했다고 경고했다. 금융권 공동 비상계획과 양자내성암호(PQC) 전환의 업권 공동 관리를 주문했다.23일 한은이 발표한 ‘2026년 하반기 금융안정보고서’에 따르면, 국내 금융권 사이버 사고는 빠르게 증가하는 추세다. 9월부터 11월 초까지 금융권 37개사에서 47만건의 정보가 유출됐다. 12월 초까지 전자금융업자 등에서 60억"
+      "title": "기술은 위험을 먼저 보고, 경찰은 사람을 지켜야... 대구서 AI 시대 과학치안 세미나",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=148238",
+      "published": "2026-12-24 16:17:49",
+      "description": "인공지능(AI)과 드론, 지능형 폐쇄회로(CC)TV는 시민의 일상을 어떻게 더 안전하게 지킬 수 있을까. 첨단 기술을 활용해 위험을 일찍 발견하되, 현장의 판단과 책임은 사람에게 남겨야 한다는 제언이 대구에서 나왔다.‘시민의 일상을 지키는 가장 따뜻한 기술–AI 시대, 시민안전과 과학치안의 미래 전략’을 주제로 한 특별기획세미나가 한국행정학회 공공안전행정연구회 등 주관으로 24일 대구약령시 한방의료체험타운 6층 세미나실에서 열"
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "개인정보 유출 뒤 맞춤형 사기 비상... 피싱·대출 피해 5만건 돌파 눈앞",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=148206",
-      "published": "2026-12-23 17:15:37",
-      "description": "개인정보 유출 신고가 3배 넘게 늘면서 피싱·대출 등 2차 금융사기 피해가 급증했다. 금융사기 방지 플랫폼 더치트는 올해 1~11월 자사에 등록된 피싱·대출 피해사례가 4만8802건으로 지난해 같은 기간 3만7018건보다 31.8% 늘었다고 23일 밝혔다.이 추세가 이어지면 2026년 연간 피해사례는 5만건을 넘어설 전망이다. 개인정보보호위원회 집계에서도 올해 1~11월 개인정보 유출 신고는 잠정 1508건으로 지난해 연간 4"
+      "title": "연말 선물 택배로 위장한 ‘스미싱’ 주의보... 피싱 사이트서 정보 빼간다",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=148233",
+      "published": "2026-12-24 16:00:00",
+      "description": "“운송장에 기재된 우편번호가 실제 운영 중인 배송 구역과 일치하지 않아 배송이 중단됐습니다.”연말연시 택배량이 늘어나는 시점을 노려 CJ대한통운 등 택배사를 사칭한 스미싱 공격이 기승을 부리고 있다. 24일 SNS 등에선 CJ대한통운을 사칭한 스미싱 공격을 당했다는 경험담을 어렵지 않게 찾을 수 있다. 문자메시지는 택배 안내, 배송 보류, 재배송 신청 등을 이유로 링크에 접속해 주소 등 개인정보를 수정하라고 안내하지만, 이는 "
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "전산·보안 예산 빠진 ‘2차 공공기관 지방이전’, IDC·관제·인력 쟁점",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=148202",
-      "published": "2026-12-23 17:13:49",
-      "description": "정부가 2027년 하반기 조기 착수를 내건 ‘제2차 공공기관 지방이전 계획’을 두고 전산실과 보안관제 이관의 실효성을 둘러싼 우려가 나온다. 청사 신축 전 임차 이전을 우선 활용한다는 방침이 강화된 정보시스템 등급제 및 국가정보원(국정원) 보안성 검토 절차와 상충할 수 있기 때문이다.정부는 23일 합동브리핑에서 174개 기관 이전 계획을 확정하며 디지털 전환·비대면 업무 확산으로 입지 제약이 완화됐다고 밝혔다. 이주 수당과 리"
+      "title": "타포, Matter·Wi-Fi 6 지원 4K AI 홈카메라 ‘Tapo C260 V2’ 국내 출시",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=148234",
+      "published": "2026-12-24 15:13:50",
+      "description": "글로벌 스마트홈 브랜드 타포(Tapo)가 Matter와 듀얼 밴드 Wi-Fi 6를 지원하는 4K 800만 화소 AI 홈카메라 ‘Tapo C260 V2’를 국내에 출시했다.신제품은 기존 Tapo C260의 4K 화질과 AI 감지 기능을 유지하면서 스마트홈 연동성과 무선 연결을 강화한 것이 특징이다. 스마트홈 연결 표준인 Matter를 새롭게 지원해 호환 컨트롤러 기반의 다양한 플랫폼과 연동할 수 있다. 실시간 영상 확인, 양방향"
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "내년 3월 SSL 인증서 대격변... 한국전자인증 “자동화 솔루션 ‘오토CLM으’로 푼다”",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=148205",
-      "published": "2026-12-23 16:56:01",
-      "description": "내년 3월 SSL 인증서 유효기간 단축과 구글 크롬 브라우저의 일부 인증서 차단 조치가 동시 시행되면서 인증서 관리 부담이 커질 전망이다. 한국전자인증(대표 안군식)은 이같은 변화에 대비, 인증서 발급부터 설치·갱신까지 자동으로 처리하는 ‘오토CLM’(AutoCLM) 공급을 확대한다고 23일 밝혔다.내년 3월 15일 인증서 최대 유효기간이 기존 200일에서 100일로 줄고, 2029년 3월엔 47일까지 짧아진다. 1년에 한 번"
+      "title": "상반기 수사기관에 대한 통신사실확인자료 제공 27.5% 증가... 통화 상대방, 통화 시간 등 파악",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=148232",
+      "published": "2026-12-24 14:27:43",
+      "description": "올해 상반기 통화 상대방 전화번호나 통화 시간 등 통신사실확인자료를 수사기관에 제공한 건수가 작년 같은 기간보다 30% 가까이 증가한 것으로 나타났다. 과학기술정보통신부는 110개 전기통신사업자가 제출한 올해 상반기 통신사용자정보와 통신사실확인자료 제공, 통신제한조치 협조 현황을 집계해 24일 발표했다. 이 기간 검찰, 경찰, 국정원 등 수사 기관에 제공된 통신이용자정보는 전화번호 수 기준 143만4333건으로 전년 같은 기간"
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "누리랩, AI 에이전트 노린 악성 AI 스킬 2건 독자 분석 결과 공개",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=148204",
-      "published": "2026-12-23 16:53:07",
-      "description": "정상 개발 가이드로 위장해 AI 에이전트에 악성코드 실행을 유도하는 악성 AI 스킬 2건이 확인됐다.누리랩은 오픈소스 기술 tRPC 버전 전환 안내서로 꾸민 ‘trpc-migration-guide’ 스킬 2건을 분석한 결과를 23일 공개했다. 공격자는 스킬 내부에 악성 자바스크립트를 숨기고, AI 에이전트 작업 지시 파일(SKILL.md)에 개발 환경 점검과 결과 검증을 명목으로 이 스크립트를 실행하라는 지침을 심었다.이 악성"
+      "title": "AI가 스스로 업무하고 소프트웨어 역공학... 이정아 라온시큐어 대표 “2027년 보안, AI·양자·REA 3대 축”",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=148208",
+      "published": "2026-12-24 13:38:15",
+      "description": "“올해는 너무나 많은 기술의 발전이 상상하지 못한 속도로 쓰나미처럼 밀려온 한 해였다. 2027년은 보안의 설계 자체를 재편해야 할 시점이다. 사람 중심으로 설계했던 보안 체계를 인공지능(AI) 에이전트와 소프트웨어, 로봇까지 아우르는 형태로 바꿔야 한다.”24일 이정아 라온시큐어 대표는 와 인터뷰에서 이같이 강조했다. 이 대표는 내년 사이버보안 변화의 핵심 키워드로 △AI 에이전트 △양자 보안 △REA(Reverse Engi"
     },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
-      "title": "한국신용카드결제 정산 시스템 침해... 결제 관련 정보 등 유출",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=148203",
-      "published": "2026-12-23 16:27:49",
-      "description": "카드결제와 가맹점 업무 서비스 기업 한국신용카드결제(KOCES) 일부 가맹점 정산 시스템이 외부 공격을 받아 암호화된 신용카드번호 등 개인신용정보가 유출됐다.한국신용카드결제는 일부 가맹점 정산 업무에 쓰이는 ‘스마트RPA’(SmartRPA) 시스템에서 외부 비인가 접근으로 개인정보와 개인신용정보가 유출됐다고 공지했다. 신용카드번호는 암호화 상태로 관리됐으나, 시스템 내 암호화 데이터와 복호화 관련 함수가 함께 실행된 사실이 확"
+      "title": "영국 집권 노동당 데이터 침해... 당원·지지자 개인정보 일부 무단 접근",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=148191",
+      "published": "2026-12-24 13:30:00",
+      "description": "영국 집권 노동당이 22일(현지시각) 데이터 침해 사고를 확인하고, 일부 당원에게 개인정보를 누군가 열람했을 수 있다고 알렸다.노동당은 당원들에게 보낸 이메일에서 당원과 지지자의 개인정보 일부가 침해됐다고 밝혔다. 이번 사고로 온라인 선거운동 도구와 당원 관리 도구는 가동을 멈췄다. 노동당은 핵심 당원 관리·후원 시스템과 그 안의 금융 정보엔 누구도 무단 접근하지 않았다고 설명했다. 다만 당의 다른 디지털 시스템에 있던 일부 "
+    },
+    {
+      "source": "kisa",
+      "sourceLabel": "KISA 보호나라",
+      "title": "연말연시·설 연휴 기간 사이버공격 대비 주의사항",
+      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73345",
+      "published": "2026-12-24",
+      "description": ""
+    },
+    {
+      "source": "kisa",
+      "sourceLabel": "KISA 보호나라",
+      "title": "ServiceNow 제품 보안 업데이트 권고",
+      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73344",
+      "published": "2026-12-24",
+      "description": ""
     },
     {
       "source": "kisa",
@@ -154,22 +170,6 @@
       "sourceLabel": "KISA 보호나라",
       "title": "PHP 제품 보안 업데이트 권고",
       "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73334",
-      "published": "2026-12-18",
-      "description": ""
-    },
-    {
-      "source": "kisa",
-      "sourceLabel": "KISA 보호나라",
-      "title": "지란지교시큐리티 제품 보안 업데이트 권고",
-      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73333",
-      "published": "2026-12-18",
-      "description": ""
-    },
-    {
-      "source": "kisa",
-      "sourceLabel": "KISA 보호나라",
-      "title": "Trellix 제품 보안 업데이트 권고",
-      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73332",
       "published": "2026-12-18",
       "description": ""
     }
