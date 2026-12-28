@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:47:57.021Z",
+  "updatedAt": "2026-12-28T01:06:08.544Z",
   "sources": [
     {
       "source": "boannews",
@@ -13,6 +13,14 @@
     }
   ],
   "items": [
+    {
+      "source": "boannews",
+      "sourceLabel": "보안뉴스",
+      "title": "[DEF CON34 에필로그] AI도 못풀던 그 문제, ‘rfc1149a’ 기억하나요?",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=148236",
+      "published": "2026-12-28 08:30:00",
+      "description": "한국팀이 뛰어난 AI 활용 역량으로 글로벌 2위에 올랐던 올해 ‘데프콘34’(DEF CON34) CTF에서 해커들을 정말 힘들게 했던 문제가 있다. 당시 라스베이거스 현장에서 만난 해커들은 가장 어려웠던 문제로 ‘rfc1149a’를 꼽았다. 그 이유는 “AI로 풀 수 없어서”라고 이구동성 답했다.‘rfc1149a’는 16진수의 패킷 데이터가 담긴 14장의 문서 이미지를 들판에 뿌린 이미지를 조각 조각 찢어놓고 각 조각마다 이미"
+    },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
@@ -84,14 +92,6 @@
       "link": "https://www.boannews.com/news/articleView.html?idxno=148250",
       "published": "2026-12-26 16:46:19",
       "description": "북한과 연계된 해킹 조직이 생성형 인공지능(AI)을 단순한 보조 도구가 아닌 범죄 활동 전반을 지원하는 핵심 수단으로 활용한 사실이 드러났다. AI로 악성코드를 만들고 피해자를 속이는 것은 물론, 탈취한 자료를 분석해 돈이 될 만한 정보를 찾아내고 다음 공격 대상을 선별하는 데까지 AI를 동원했다.월스트리트저널(WSJ)은 25일(현지시간) 북한 해킹 조직과 연결된 서버에서 확보한 방대한 자료를 분석해 이 같은 사실을 보도했다."
-    },
-    {
-      "source": "boannews",
-      "sourceLabel": "보안뉴스",
-      "title": "GIST AI 플랫폼 해킹... 회원 329명 개인정보 유출",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=148249",
-      "published": "2026-12-26 15:10:12",
-      "description": "광주과학기술원(GIST)이 운영하는 슈퍼컴퓨팅센터 AI 플랫폼(OpenHPC)에 대한 외부 해킹 공격으로 회원 329명의 개인정보가 유출되는 사고가 발생했다.GIST는 24일 홈페이지 공지사항을 통해 슈퍼컴퓨팅센터 AI 플랫폼(OpenHPC)에 대한 외부의 불법적 접근으로 회원 및 탈퇴회원의 개인정보가 유출됐다고 밝혔다.GIST에 따르면 공격자는 12월 20일 오후 5시 45분부터 6시 15분까지 약 30분간 플랫폼에 무단 접"
     },
     {
       "source": "kisa",
