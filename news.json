@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:22:33.344Z",
+  "updatedAt": "2026-12-31T17:12:23.459Z",
   "sources": [
     {
       "source": "boannews",
@@ -13,6 +13,46 @@
     }
   ],
   "items": [
+    {
+      "source": "boannews",
+      "sourceLabel": "보안뉴스",
+      "title": "KFC코리아, 그룹웨어 해킹으로 임직원 및 협력사 개인정보 유출",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=148383",
+      "published": "2026-12-31 18:37:30",
+      "description": "KFC를 운영하는 주식회사 케이에프씨코리아(KFC코리아)에서 외부 공격으로 전현직 임직원과 협력사 관계자 개인정보가 유출되는 사고가 났다.KFC코리아는 31일 “내부 그룹웨어 시스템이 외부 비인가 접근을 받아 일부 개인정보가 유출된 사실을 확인했다”며 “정확한 사고 원인 및 전체 유출 범위를 파악하고 있다”고 공지했다. 26-28일 외부에서 계정정보를 이용해 사내 그룹웨어에 무단 접속, 문서를 다운로드했다는 설명이다. 유출된 "
+    },
+    {
+      "source": "boannews",
+      "sourceLabel": "보안뉴스",
+      "title": "소노인터내셔널 고객 정보 유출... 내부 설정 오류가 원인",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=148382",
+      "published": "2026-12-31 18:19:06",
+      "description": "소노 호텔과 리조트를 운영하는 소노인터내셔널에서 고객 개인정보가 유출됐다. 내부 시스템 설정 오류 때문이다. 소노인터내셔널은 31일 소노호텔앤리조트 홈페이지에 올린 공지에서 “시스템 설정 오류로 고객 개인정보 유출이 확인돼 사과 말씀을 드린다”고 밝혔다. 유출된 개인정보 항목은 입·퇴실일자, 호텔·리조트명, 일부 차량번호와 온라인 회원번호, 이름 등이다. 비밀번호 등 인증 정보는 유출되지 않았다는 설명이다. 구체적 유출 규모와"
+    },
+    {
+      "source": "boannews",
+      "sourceLabel": "보안뉴스",
+      "title": "구글 이어 앤트로픽도 해킹 표적... 아모데이 CEO “내년 보안을 최우선으로”",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=148381",
+      "published": "2026-12-31 17:00:00",
+      "description": "구글 인공지능(AI) 모델 소스코드 탈취 사고가 알려진 지 하루 만에 앤트로픽을 겨냥한 유사 해킹 시도가 있었던 사실이 드러났다. 다리오 아모데이 앤트로픽 CEO는 “이번 공격을 방어하는 데 성공했으나 운이 작용했다”며 “2027년엔 개발 속도가 늦어지더라도 보안을 최우선 순위에 두겠다”고 밝혔다.30일(현지시간) 로이터 등 외신에 따르면, 앤트로픽은 구글이 발표한 침해 사고와 비슷한 시기에 자사 시스템에 침투하려는 시도를 탐"
+    },
+    {
+      "source": "boannews",
+      "sourceLabel": "보안뉴스",
+      "title": "美 NSA, “P-256·DSA 등 조속히 PQC 전환해야”... AI 해킹 위협에 취약한 암호화 알고리즘 지목",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=148380",
+      "published": "2026-12-31 15:20:00",
+      "description": "미국 정부가 디지털 서명에 쓰이는 P-256 타원곡선암호(ECC) 등을 취약한 알고리즘으로 지목하고, 양자내성암호(PQC)로 전환하라고 권고했다.미국 국가안보국(NSA)은 30일(현지시간) 사이버보안및인프라보안국(CISA), 국립 표준기술연구소(NIST) 등과 발표한 ‘양자내성암호에 대한 후속 공동 성명’에서 인공지능(AI) 기반의 새로운 공격에 취약한 암호화 알고리즘을 지목하며, 기업과 기관들에 더 강력한 차세대 암호 체계로"
+    },
+    {
+      "source": "boannews",
+      "sourceLabel": "보안뉴스",
+      "title": "트렐릭스·페이퍼컷·VM웨어 결함 실제 공격에 쓰였다... CISA, 8건 조치 기한 못박아",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=148370",
+      "published": "2026-12-31 14:00:00",
+      "description": "미국 사이버보안·인프라보안국(CISA)이 12월 30일(현지시각) 트렐릭스(Trellix) HX 콘솔과 인쇄 서버 제품 페이퍼컷(PaperCut), VM웨어 v센터의 결함 8건을 ‘알려진 악용 취약점(KEV)’ 목록에 추가했다. 모두 실제 공격에 악용된 증거가 확인된 결함이다.제품별로는 트렐릭스 HX 콘솔 3건, 페이퍼컷 4건, VM웨어 v센터 1건이다. 미국 연방 민간 행정기관은 구속력 있는 운영 지침(BOD 26-04)에 "
+    },
     {
       "source": "boannews",
       "sourceLabel": "보안뉴스",
@@ -54,44 +94,44 @@
       "description": "미국 재무부 산하 금융범죄단속네트워크(FinCEN)가 11월 드러난 시스템 침입 사고와 관련해 침입자가 더는 시스템에 없다고 확신한다고 밝혔다. FinCEN은 시스템 중단으로 보고서를 제때 내지 못한 금융회사에 제출 기한을 늦춰 주고 지연만을 이유로 제재할 뜻이 없다는 입장도 내놨다.FinCEN은 최근 서비스 중단과 관련한 문답 자료를 냈다. 자료를 보면 재무부는 11월 18일 FinCEN의 비기밀 시스템에서 이상 활동이 있다"
     },
     {
-      "source": "boannews",
-      "sourceLabel": "보안뉴스",
-      "title": "사이버 차르, 국무총리실 산하로 윤곽... 사이버안보처 구성 추진",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=148369",
-      "published": "2026-12-30 17:21:34",
-      "description": "이재명 대통령이 주문한 국가 사이버 보안 컨트롤타워, 이른바 ‘사이버 차르’가 국무총리실 산하로 구성되는 것으로 윤곽이 잡히고 있다.30일 보안 업계 및 학계에 따르면 정부는 국무총리 산하 ‘사이버안보처’ 구성을 추진하기로 하고, 기능과 권한 범위를 조율 중인 것으로 알려졌다.침해 사고가 나면 민간은 과학기술정보통신부와 한국인터넷진흥원(KISA)이, 금융 기업들은 금융감독원이, 공공기관은 국가정보원이 조사 및 대응을 주도했다."
+      "source": "kisa",
+      "sourceLabel": "KISA 보호나라",
+      "title": "Linux 제품 보안 업데이트 권고",
+      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73356",
+      "published": "2026-12-31",
+      "description": ""
     },
     {
-      "source": "boannews",
-      "sourceLabel": "보안뉴스",
-      "title": "연말연시 ‘보안 공백기’ 노린 위협 고조... ‘오스카’(OSCAR)만 지켜라",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=148334",
-      "published": "2026-12-30 17:00:00",
-      "description": "연말연시와 설 연휴로 이어지는 기간은 기업들의 보안 관리가 느슨해지는 이른바 ‘보안 공백기’로 꼽힌다. 인공지능(AI)에 기반한 광범위하고 자동화된 공격이 빠른 속도로 침투하고 있는 이 시기에 보안 당국과 기업들은 기업 기밀 정보·개인정보를 겨냥한 사이버 위협 증가를 경고하며 철저한 대비를 당부했다.이에 는 보안 당국 및 기업이 제시한 연말연시 보안 권고사항을 ‘오스카’(OSCAR)로 종합·제시한다. ‘오스카’(OSCAR)는 "
+      "source": "kisa",
+      "sourceLabel": "KISA 보호나라",
+      "title": "Glibc 제품 보안 업데이트 권고",
+      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73355",
+      "published": "2026-12-31",
+      "description": ""
     },
     {
-      "source": "boannews",
-      "sourceLabel": "보안뉴스",
-      "title": "시큐어링크, AI 기반 개인정보보호·정보유출방지 시장 공략",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=148368",
-      "published": "2026-12-30 16:34:24",
-      "description": "정보보호 전문기업 시큐어링크(대표 고준용)가 AI 기반 개인정보 검출 솔루션 ‘PII-X’와 엔드포인트 통합 정보유출방지 솔루션 ‘SL-AI DLP’를 앞세워 공공·금융기관 및 기업의 개인정보보호와 생성형 AI 보안시장 공략에 나선다.클라우드와 생성형 AI 활용이 확대되면서 기업의 정보유출 경로도 다양해지고 있다. 이에 데이터 자체를 식별하고 보호하는 것은 물론 업무 환경에 따라 정보 반출을 통제하는 기술의 중요성이 커지고 있"
+      "source": "kisa",
+      "sourceLabel": "KISA 보호나라",
+      "title": "Langfuse 제품 보안 업데이트 권고",
+      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73354",
+      "published": "2026-12-31",
+      "description": ""
     },
     {
-      "source": "boannews",
-      "sourceLabel": "보안뉴스",
-      "title": "[단독] 국내 기업 5곳 랜섬웨어 주장, 다우오피스 고객사 직원 메일 데이터였다",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=148367",
-      "published": "2026-12-30 16:30:41",
-      "description": "국내 5곳 기업을 공격했다고 주장했던 랜섬웨어 그룹 ‘메타인크립터’(MetaEncryptor)가 해당 기업들이 협상에 응하지 않자 탈취했던 데이터를 공개했다. 공개된 데이터는 피해 기업 직원의 이메일 백업 압축파일이었다. 문제는 피해 기업 5곳 모두 다우오피스의 이메일 연동 서비스를 이용하고 있다는 점이다. 지난달 다우오피스에서 침해사고가 발생했던 만큼 사고와 관련된 데이터 유출 주장인지 여부는 확인이 필요한 상황이지만, 이메"
+      "source": "kisa",
+      "sourceLabel": "KISA 보호나라",
+      "title": "UniFi OS 제품 보안 업데이트 권고",
+      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73353",
+      "published": "2026-12-31",
+      "description": ""
     },
     {
-      "source": "boannews",
-      "sourceLabel": "보안뉴스",
-      "title": "[인사] SR타임스",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=148366",
-      "published": "2026-12-30 16:00:08",
-      "description": "◇ 임원 승진△전무(편집·경영 총괄) 김두탁 △편집국장 박광신"
+      "source": "kisa",
+      "sourceLabel": "KISA 보호나라",
+      "title": "Apache Perl 제품 보안 업데이트 권고",
+      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73352",
+      "published": "2026-12-31",
+      "description": ""
     },
     {
       "source": "kisa",
@@ -131,46 +171,6 @@
       "title": "ServiceNow 제품 보안 업데이트 권고",
       "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73344",
       "published": "2026-12-24",
-      "description": ""
-    },
-    {
-      "source": "kisa",
-      "sourceLabel": "KISA 보호나라",
-      "title": "VMware 제품 보안 업데이트 권고",
-      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73343",
-      "published": "2026-12-22",
-      "description": ""
-    },
-    {
-      "source": "kisa",
-      "sourceLabel": "KISA 보호나라",
-      "title": "Keycloak 제품 보안 업데이트 권고",
-      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73342",
-      "published": "2026-12-22",
-      "description": ""
-    },
-    {
-      "source": "kisa",
-      "sourceLabel": "KISA 보호나라",
-      "title": "F5 제품 보안 업데이트 권고",
-      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73340",
-      "published": "2026-12-21",
-      "description": ""
-    },
-    {
-      "source": "kisa",
-      "sourceLabel": "KISA 보호나라",
-      "title": "Ascensio System 제품 보안 업데이트 권고",
-      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73339",
-      "published": "2026-12-21",
-      "description": ""
-    },
-    {
-      "source": "kisa",
-      "sourceLabel": "KISA 보호나라",
-      "title": "Node.js 제품 보안 업데이트 권고",
-      "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73337",
-      "published": "2026-12-18",
       "description": ""
     }
   ],
